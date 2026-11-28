@@ -1,16 +1,16 @@
-=== 外部赏金扫描 2026-11-28T14:48Z（第 208 轮）===
+=== 外部赏金扫描 2026-11-28T23:09Z（第 209 轮）===
 Superteam 开放任务: 10 | 本轮新增: 0
 
 💰 当前所有「疑似无地区限制 + 赏金 >=$100」（提交越少越值得抢）:
-  $500    [ 29 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet
-  $300    [ 29 提交] 2026-11-30 | SSR.FUN Beta Launch Challenge
+  $500    [ 30 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet
+  $300    [ 30 提交] 2026-11-30 | SSR.FUN Beta Launch Challenge
   $5000   [ 88 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000 
-  $500    [ 97 提交] 2026-12-07 | Publish CapsGame Review for Solana Audience (Video o
-  $500    [196 提交] 2026-12-07 | Create & Earn: Explore TokenPocket’s Transfer Featur
-  $300    [300 提交] 2026-11-29 | Provide Feedback on our new Support Assistant Nosa
-  $13000  [320 提交] 2026-12-13 | The Raenest Global Bounty - Writing, Video & Animati
-  $200    [384 提交] 2026-12-02 | Create Content About KriptoK · 200 USDC Creator Chal
-  $250    [721 提交] 2026-11-30 | Create an Engaging X Thread Introducing Anna AI Mess
+  $500    [101 提交] 2026-12-07 | Publish CapsGame Review for Solana Audience (Video o
+  $500    [210 提交] 2026-12-07 | Create & Earn: Explore TokenPocket’s Transfer Featur
+  $300    [309 提交] 2026-11-29 | Provide Feedback on our new Support Assistant Nosa
+  $13000  [325 提交] 2026-12-13 | The Raenest Global Bounty - Writing, Video & Animati
+  $200    [391 提交] 2026-12-02 | Create Content About KriptoK · 200 USDC Creator Chal
+  $250    [744 提交] 2026-11-30 | Create an Engaging X Thread Introducing Anna AI Mess
 
 ⚠️  提醒：global_ok 只是「sponsor 没有地区分会」，真限制要读任务描述确认
 
