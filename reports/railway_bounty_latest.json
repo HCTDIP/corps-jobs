@@ -1,6 +1,6 @@
 {
- "at": "2026-11-29T00:02:05.064836+00:00",
- "total": 26,
+ "at": "2026-11-29T07:58:13.793326+00:00",
+ "total": 27,
  "hot": [
   {
    "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
@@ -41,8 +41,8 @@
  ],
  "new": [
   {
-   "h": "/questions/managed-health-check-and-terminal-reacha-4e3a504b",
-   "t": "Managed health-check and terminal reachability failure — private SFO deployment $20 0 replies 36m by neurospicymumma",
+   "h": "/questions/helping-with-setup-my-project-c5999f4c",
+   "t": "Helping with setup my project $10 0 replies 10m by itaides",
    "score": -1,
    "notes": [
     "陈旧",
@@ -88,6 +88,14 @@
    ]
   },
   {
+   "h": "/questions/managed-health-check-and-terminal-reacha-4e3a504b",
+   "t": "Managed health-check and terminal reachability failure — private SFO deployment",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/how-to-migrate-the-bucket-contents-7dd22b8c",
    "t": "How to migrate the bucket contents",
    "score": 2,
@@ -108,15 +116,6 @@
    "t": "Template Request: ELK Stack (Elastic, Logstash, Kibana)",
    "score": 2,
    "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/managed-health-check-and-terminal-reacha-4e3a504b",
-   "t": "Managed health-check and terminal reachability failure — private SFO deployment $20 0 replies 36m by neurospicymumma",
-   "score": -1,
-   "notes": [
-    "陈旧",
     "竞争低"
    ]
   },
@@ -150,6 +149,15 @@
   {
    "h": "/questions/i-am-facing-problem-with-deploying-a-wro-f9cd5ada",
    "t": "I am facing problem when deploying a wrodpress template. $10 1 reply 10m by thompsonkylaw",
+   "score": -1,
+   "notes": [
+    "陈旧",
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/helping-with-setup-my-project-c5999f4c",
+   "t": "Helping with setup my project $10 0 replies 10m by itaides",
    "score": -1,
    "notes": [
     "陈旧",
