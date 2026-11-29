@@ -35,7 +35,7 @@ INFRA = ["anycast", "misrout", "latency", "disk i/o", "i/o degradation", "blackh
 # 我们的强项：提问 / 配置 / API 型
 STRONG = ["how do i", "how can i", "is there", "can railway", "clarif", "supported",
           "environment", "config", "variable", " api", " cli", " ssh", "token",
-          "scope", "sync", "permission", "certificate"]
+          "scope", "sync", "permission", "certificate", "配置型", "提问"]
 
 
 def score(item):
