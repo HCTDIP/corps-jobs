@@ -1,7 +1,16 @@
 {
- "at": "2026-11-29T07:58:13.793326+00:00",
- "total": 27,
+ "at": "2026-11-29T18:18:32.791566+00:00",
+ "total": 28,
  "hot": [
+  {
+   "h": "/questions/edge-pop-iad1-forwards-railway-s-own-inf-182552e5",
+   "t": "Edge PoP iad1 forwards Railway's own infrastructure IP as client IP (X-Forwarded-For / X-Real-IP)",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
   {
    "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
    "t": "Non-root runtime and persistent volume permissions",
@@ -14,15 +23,6 @@
   {
    "h": "/questions/sleeping-webhook-api-gateway-502-1c6e0de4",
    "t": "Sleeping Webhook API Gateway 502",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/edge-pop-iad1-forwards-railway-s-own-inf-182552e5",
-   "t": "Edge PoP iad1 forwards Railway's own infrastructure IP as client IP (X-Forwarded-For / X-Real-IP)",
    "score": 4,
    "notes": [
     "竞争低",
@@ -41,16 +41,32 @@
  ],
  "new": [
   {
-   "h": "/questions/helping-with-setup-my-project-c5999f4c",
-   "t": "Helping with setup my project $10 0 replies 10m by itaides",
-   "score": -1,
+   "h": "/questions/site-not-work-from-mobile-72fded3d",
+   "t": "site not work from mobile",
+   "score": 2,
    "notes": [
-    "陈旧",
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/backup-068222e0",
+   "t": "Backup",
+   "score": 2,
+   "notes": [
     "竞争低"
    ]
   }
  ],
  "all": [
+  {
+   "h": "/questions/edge-pop-iad1-forwards-railway-s-own-inf-182552e5",
+   "t": "Edge PoP iad1 forwards Railway's own infrastructure IP as client IP (X-Forwarded-For / X-Real-IP)",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
   {
    "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
    "t": "Non-root runtime and persistent volume permissions",
@@ -70,8 +86,8 @@
    ]
   },
   {
-   "h": "/questions/edge-pop-iad1-forwards-railway-s-own-inf-182552e5",
-   "t": "Edge PoP iad1 forwards Railway's own infrastructure IP as client IP (X-Forwarded-For / X-Real-IP)",
+   "h": "/questions/paperclip-zero-config-deployment-fails-49d170a8",
+   "t": "Paperclip (Zero Config) deployment fails twice with Infrastructure Error",
    "score": 4,
    "notes": [
     "竞争低",
@@ -79,12 +95,19 @@
    ]
   },
   {
-   "h": "/questions/paperclip-zero-config-deployment-fails-49d170a8",
-   "t": "Paperclip (Zero Config) deployment fails twice with Infrastructure Error",
-   "score": 4,
+   "h": "/questions/site-not-work-from-mobile-72fded3d",
+   "t": "site not work from mobile",
+   "score": 2,
    "notes": [
-    "竞争低",
-    "提问·配置型"
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/backup-068222e0",
+   "t": "Backup",
+   "score": 2,
+   "notes": [
+    "竞争低"
    ]
   },
   {
@@ -106,14 +129,6 @@
   {
    "h": "/questions/volume-backed-service-stuck-at-40-kb-s-2a89919b",
    "t": "Volume-backed service stuck at ~40 KB/s inbound, redeploys don't help (us-east4)",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/elk-stack-elastic-logstash-kibana-1290eca7",
-   "t": "Template Request: ELK Stack (Elastic, Logstash, Kibana)",
    "score": 2,
    "notes": [
     "竞争低"
