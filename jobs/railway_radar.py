@@ -87,11 +87,11 @@ def main():
     seen = set(prev.get("slugs", []))
     new = [x for x in items if x["h"] not in seen]
     json.dump({"slugs": [x["h"] for x in items]}, open(STATE, "w"), indent=1)
-    json.dump({"at": datetime.datetime.now(datetime.UTC).isoformat(),
+    json.dump({"at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
                "total": len(items), "hot": hot, "new": new, "all": items},
               open(REPORT, "w"), indent=1, ensure_ascii=False)
 
-    print(f"[railway-radar] {datetime.datetime.now(datetime.UTC):%Y-%m-%d %H:%MZ} "
+    print(f"[railway-radar] {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%MZ} "
           f"total={len(items)} hot={len(hot)} new={len(new)}")
     for x in new:
         print(f"  🆕 {x['t'][:100]}")
