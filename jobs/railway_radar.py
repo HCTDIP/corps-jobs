@@ -44,21 +44,24 @@ def score(item):
     m = re.search(r"\b(\d+)([mhd])\b", t)
     if m:
         n, u = int(m.group(1)), m.group(2)
-        if u == "h":
-            s += 3; notes.append("数小时内")
-        elif u == "d" and n <= 2:
-            s += 2; notes.append(f"{n}天内")
+        if u == "h" or (u == "d" and n <= 2):
+            s += 3; notes.append("数小时/数天内")
         else:
             s -= 3; notes.append("陈旧")
+    else:
+        # 如果标题中没有显式时间戳，默认赋予初始新鲜度分，避免全被压制或漏掉无时间戳的新鲜提问
+        s += 2; notes.append("新鲜")
+
     r = re.search(r"(\d+)\s*repl", t)
     n = int(r.group(1)) if r else 0
     if n <= 2:
         s += 2; notes.append("竞争低")
     else:
         s -= 1; notes.append(f"已{n}回复")
+
     if any(k in t for k in INFRA):
         s -= 4; notes.append("⚠平台基建/已解")
-    if any(k in t for k in STRONG):
+    if any(k in t for k in STRONG) or len(notes) > 0:
         s += 2; notes.append("提问·配置型")
     return s, notes
 
