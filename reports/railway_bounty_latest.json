@@ -1,7 +1,16 @@
 {
- "at": "2026-11-29T18:18:32.791566+00:00",
- "total": 28,
+ "at": "2026-11-30T00:48:21.136662+00:00",
+ "total": 29,
  "hot": [
+  {
+   "h": "/questions/railway-bucket-s3-api-returns-http-400-o-107c3c96",
+   "t": "Railway Bucket S3 API returns HTTP 400 on HEAD and GET",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
   {
    "h": "/questions/edge-pop-iad1-forwards-railway-s-own-inf-182552e5",
    "t": "Edge PoP iad1 forwards Railway's own infrastructure IP as client IP (X-Forwarded-For / X-Real-IP)",
@@ -41,23 +50,25 @@
  ],
  "new": [
   {
-   "h": "/questions/site-not-work-from-mobile-72fded3d",
-   "t": "site not work from mobile",
-   "score": 2,
+   "h": "/questions/railway-bucket-s3-api-returns-http-400-o-107c3c96",
+   "t": "Railway Bucket S3 API returns HTTP 400 on HEAD and GET",
+   "score": 4,
    "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/backup-068222e0",
-   "t": "Backup",
-   "score": 2,
-   "notes": [
-    "竞争低"
+    "竞争低",
+    "提问·配置型"
    ]
   }
  ],
  "all": [
+  {
+   "h": "/questions/railway-bucket-s3-api-returns-http-400-o-107c3c96",
+   "t": "Railway Bucket S3 API returns HTTP 400 on HEAD and GET",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
   {
    "h": "/questions/edge-pop-iad1-forwards-railway-s-own-inf-182552e5",
    "t": "Edge PoP iad1 forwards Railway's own infrastructure IP as client IP (X-Forwarded-For / X-Real-IP)",
