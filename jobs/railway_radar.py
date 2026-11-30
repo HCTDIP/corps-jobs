@@ -41,23 +41,32 @@ STRONG = ["how do i", "how can i", "is there", "can railway", "clarif", "support
 def score(item):
     t = (item.get("t") or "").lower()
     s, notes = 0, []
+    # 排除已明确指出解决或无效的陈旧条目
+    if any(k in t for k in INFRA):
+        s -= 4; notes.append("⚠平台基建/已解")
+
     m = re.search(r"\b(\d+)([mhd])\b", t)
     if m:
         n, u = int(m.group(1)), m.group(2)
-        if u == "h":
+        if u == "h" and n <= 24:
             s += 3; notes.append("数小时内")
         elif u == "d" and n <= 2:
             s += 2; notes.append(f"{n}天内")
         else:
             s -= 3; notes.append("陈旧")
+    else:
+        # 如果没有时间标记，默认给予中性或轻微扣分防止陈旧任务高亮
+        pass
+
     r = re.search(r"(\d+)\s*repl", t)
     n = int(r.group(1)) if r else 0
-    if n <= 2:
+    if n <= 1:
         s += 2; notes.append("竞争低")
+    elif n <= 3:
+        s += 1; notes.append(f"已{n}回复")
     else:
         s -= 1; notes.append(f"已{n}回复")
-    if any(k in t for k in INFRA):
-        s -= 4; notes.append("⚠平台基建/已解")
+
     if any(k in t for k in STRONG):
         s += 2; notes.append("提问·配置型")
     return s, notes
