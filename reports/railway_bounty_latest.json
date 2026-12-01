@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T14:28:49.718554+00:00",
+ "at": "2026-12-01T06:08:30.401786+00:00",
  "total": 29,
  "hot": [
   {
@@ -37,18 +37,26 @@
     "竞争低",
     "提问·配置型"
    ]
+  }
+ ],
+ "new": [
+  {
+   "h": "/questions/build-hangs-after-install-apt-packages-fd2854ab",
+   "t": "Build hangs after \"install apt packages: libatomic1\" (Railpack, Southeast Asia)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
   },
   {
-   "h": "/questions/paperclip-zero-config-deployment-fails-49d170a8",
-   "t": "Paperclip (Zero Config) deployment fails twice with Infrastructure Error",
-   "score": 4,
+   "h": "/questions/can-hobby-show-when-an-idle-tcp-connecti-7de9a5cc",
+   "t": "Can Hobby show when an idle TCP connection to a replica closed?",
+   "score": 2,
    "notes": [
-    "竞争低",
-    "提问·配置型"
+    "竞争低"
    ]
   }
  ],
- "new": [],
  "all": [
   {
    "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
@@ -87,12 +95,19 @@
    ]
   },
   {
-   "h": "/questions/paperclip-zero-config-deployment-fails-49d170a8",
-   "t": "Paperclip (Zero Config) deployment fails twice with Infrastructure Error",
-   "score": 4,
+   "h": "/questions/build-hangs-after-install-apt-packages-fd2854ab",
+   "t": "Build hangs after \"install apt packages: libatomic1\" (Railpack, Southeast Asia)",
+   "score": 2,
    "notes": [
-    "竞争低",
-    "提问·配置型"
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/can-hobby-show-when-an-idle-tcp-connecti-7de9a5cc",
+   "t": "Can Hobby show when an idle TCP connection to a replica closed?",
+   "score": 2,
+   "notes": [
+    "竞争低"
    ]
   },
   {
@@ -122,14 +137,6 @@
   {
    "h": "/questions/how-to-migrate-the-bucket-contents-7dd22b8c",
    "t": "How to migrate the bucket contents",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/volume-backed-service-stuck-at-40-kb-s-2a89919b",
-   "t": "Volume-backed service stuck at ~40 KB/s inbound, redeploys don't help (us-east4)",
    "score": 2,
    "notes": [
     "竞争低"
