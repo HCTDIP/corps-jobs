@@ -1,7 +1,16 @@
 {
- "at": "2026-12-01T06:08:30.401786+00:00",
+ "at": "2026-12-02T03:35:57.275000+00:00",
  "total": 29,
  "hot": [
+  {
+   "h": "/questions/ssl-certificate-ebcb4eb7",
+   "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
   {
    "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
    "t": "Non-root runtime and persistent volume permissions",
@@ -23,15 +32,6 @@
   {
    "h": "/questions/edge-pop-iad1-forwards-railway-s-own-inf-182552e5",
    "t": "Edge PoP iad1 forwards Railway's own infrastructure IP as client IP (X-Forwarded-For / X-Real-IP)",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/sleeping-webhook-api-gateway-502-1c6e0de4",
-   "t": "Sleeping Webhook API Gateway 502",
    "score": 4,
    "notes": [
     "竞争低",
@@ -41,16 +41,25 @@
  ],
  "new": [
   {
-   "h": "/questions/build-hangs-after-install-apt-packages-fd2854ab",
-   "t": "Build hangs after \"install apt packages: libatomic1\" (Railpack, Southeast Asia)",
+   "h": "/questions/ssl-certificate-ebcb4eb7",
+   "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/how-to-move-s3-storage-from-one-project-8bbdc077",
+   "t": "How to move S3 storage from one project to another",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/can-hobby-show-when-an-idle-tcp-connecti-7de9a5cc",
-   "t": "Can Hobby show when an idle TCP connection to a replica closed?",
+   "h": "/questions/add-proxy-b186aaf6",
+   "t": "Add Proxy",
    "score": 2,
    "notes": [
     "竞争低"
@@ -58,6 +67,15 @@
   }
  ],
  "all": [
+  {
+   "h": "/questions/ssl-certificate-ebcb4eb7",
+   "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
   {
    "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
    "t": "Non-root runtime and persistent volume permissions",
@@ -86,12 +104,27 @@
    ]
   },
   {
-   "h": "/questions/sleeping-webhook-api-gateway-502-1c6e0de4",
-   "t": "Sleeping Webhook API Gateway 502",
-   "score": 4,
+   "h": "/questions/how-to-move-s3-storage-from-one-project-8bbdc077",
+   "t": "How to move S3 storage from one project to another",
+   "score": 2,
    "notes": [
-    "竞争低",
-    "提问·配置型"
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/add-proxy-b186aaf6",
+   "t": "Add Proxy",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/helping-with-setup-my-project-c5999f4c",
+   "t": "Helping with setup my project",
+   "score": 2,
+   "notes": [
+    "竞争低"
    ]
   },
   {
@@ -127,22 +160,6 @@
    ]
   },
   {
-   "h": "/questions/backup-068222e0",
-   "t": "Backup",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/how-to-migrate-the-bucket-contents-7dd22b8c",
-   "t": "How to migrate the bucket contents",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/selective-connectivity-issue-dns-resolu-3612b603",
    "t": "Selective Connectivity Issue: DNS Resolution/Routing Failure for specific Static IPs on priori-staging.up.railway.app $10 1 reply 10m by admin-renaissa",
    "score": -1,
@@ -172,15 +189,6 @@
   {
    "h": "/questions/i-am-facing-problem-with-deploying-a-wro-f9cd5ada",
    "t": "I am facing problem when deploying a wrodpress template. $10 1 reply 10m by thompsonkylaw",
-   "score": -1,
-   "notes": [
-    "陈旧",
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/helping-with-setup-my-project-c5999f4c",
-   "t": "Helping with setup my project $10 0 replies 10m by itaides",
    "score": -1,
    "notes": [
     "陈旧",
