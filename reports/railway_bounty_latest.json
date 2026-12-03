@@ -1,10 +1,19 @@
 {
- "at": "2026-12-02T03:35:57.275000+00:00",
+ "at": "2026-12-03T03:08:41.427681+00:00",
  "total": 29,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
    "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/private-networking-timeout-between-front-cc97b8db",
+   "t": "Private Networking timeout between Frontend (Nginx) and API Gateway after deployment",
    "score": 4,
    "notes": [
     "竞争低",
@@ -19,30 +28,12 @@
     "竞争低",
     "提问·配置型"
    ]
-  },
-  {
-   "h": "/questions/railway-bucket-s3-api-returns-http-400-o-107c3c96",
-   "t": "Railway Bucket S3 API returns HTTP 400 on HEAD and GET",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/edge-pop-iad1-forwards-railway-s-own-inf-182552e5",
-   "t": "Edge PoP iad1 forwards Railway's own infrastructure IP as client IP (X-Forwarded-For / X-Real-IP)",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
   }
  ],
  "new": [
   {
-   "h": "/questions/ssl-certificate-ebcb4eb7",
-   "t": "SSL Certificate $10 2 replies 1y by r614",
+   "h": "/questions/private-networking-timeout-between-front-cc97b8db",
+   "t": "Private Networking timeout between Frontend (Nginx) and API Gateway after deployment",
    "score": 4,
    "notes": [
     "竞争低",
@@ -50,19 +41,44 @@
    ]
   },
   {
-   "h": "/questions/how-to-move-s3-storage-from-one-project-8bbdc077",
-   "t": "How to move S3 storage from one project to another",
+   "h": "/questions/headless-chrome-timing-out-on-access-to-e3057094",
+   "t": "Headless Chrome timing out on access to .gov website (but works fine outside Railway)",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/add-proxy-b186aaf6",
-   "t": "Add Proxy",
+   "h": "/questions/postgres-tcp-proxy-refuses-connections-8f057ba3",
+   "t": "Postgres TCP proxy refuses connections (private networking works)",
    "score": 2,
    "notes": [
     "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/what-does-linking-a-service-to-a-public-a137be7d",
+   "t": "What does linking a service to a public support thread disclose?",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/infra-error-resource-busy-or-locked-5ba7b388",
+   "t": "Infra error - Resource busy or locked",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/intermittent-200-ms-egress-latency-from-898b16ff",
+   "t": "Intermittent ~200 ms egress latency from asia-southeast1 to Cloudflare (Supabase)",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
    ]
   }
  ],
@@ -77,6 +93,15 @@
    ]
   },
   {
+   "h": "/questions/private-networking-timeout-between-front-cc97b8db",
+   "t": "Private Networking timeout between Frontend (Nginx) and API Gateway after deployment",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
    "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
    "t": "Non-root runtime and persistent volume permissions",
    "score": 4,
@@ -86,21 +111,35 @@
    ]
   },
   {
-   "h": "/questions/railway-bucket-s3-api-returns-http-400-o-107c3c96",
-   "t": "Railway Bucket S3 API returns HTTP 400 on HEAD and GET",
-   "score": 4,
+   "h": "/questions/headless-chrome-timing-out-on-access-to-e3057094",
+   "t": "Headless Chrome timing out on access to .gov website (but works fine outside Railway)",
+   "score": 2,
    "notes": [
-    "竞争低",
-    "提问·配置型"
+    "竞争低"
    ]
   },
   {
-   "h": "/questions/edge-pop-iad1-forwards-railway-s-own-inf-182552e5",
-   "t": "Edge PoP iad1 forwards Railway's own infrastructure IP as client IP (X-Forwarded-For / X-Real-IP)",
-   "score": 4,
+   "h": "/questions/postgres-tcp-proxy-refuses-connections-8f057ba3",
+   "t": "Postgres TCP proxy refuses connections (private networking works)",
+   "score": 2,
    "notes": [
-    "竞争低",
-    "提问·配置型"
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/what-does-linking-a-service-to-a-public-a137be7d",
+   "t": "What does linking a service to a public support thread disclose?",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/infra-error-resource-busy-or-locked-5ba7b388",
+   "t": "Infra error - Resource busy or locked",
+   "score": 2,
+   "notes": [
+    "竞争低"
    ]
   },
   {
@@ -122,38 +161,6 @@
   {
    "h": "/questions/helping-with-setup-my-project-c5999f4c",
    "t": "Helping with setup my project",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/build-hangs-after-install-apt-packages-fd2854ab",
-   "t": "Build hangs after \"install apt packages: libatomic1\" (Railpack, Southeast Asia)",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/can-hobby-show-when-an-idle-tcp-connecti-7de9a5cc",
-   "t": "Can Hobby show when an idle TCP connection to a replica closed?",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/managed-health-check-and-terminal-reacha-4e3a504b",
-   "t": "Managed health-check and terminal reachability failure — private SFO deployment",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/site-not-work-from-mobile-72fded3d",
-   "t": "site not work from mobile",
    "score": 2,
    "notes": [
     "竞争低"
@@ -193,6 +200,15 @@
    "notes": [
     "陈旧",
     "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/intermittent-200-ms-egress-latency-from-898b16ff",
+   "t": "Intermittent ~200 ms egress latency from asia-southeast1 to Cloudflare (Supabase)",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
    ]
   },
   {
@@ -254,7 +270,7 @@
   },
   {
    "h": "/questions/per-request-ingress-metadata-required-fo-c2c61b5a",
-   "t": "Per-request ingress metadata required for HMRC fraud-prevention headers $20 2 replies 4m by raullomelino",
+   "t": "Per-request ingress metadata required for HMRC fraud-prevention headers $20 2 replies 5m by raullomelino",
    "score": -5,
    "notes": [
     "陈旧",
