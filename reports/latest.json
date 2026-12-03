@@ -1,18 +1,20 @@
 {
-  "at": "2026-12-02T09:50Z",
-  "runs": 216,
+  "at": "2026-12-03T14:13Z",
+  "runs": 217,
   "open_total": 9,
-  "new_count": 0,
-  "new_items": [],
+  "new_count": 1,
+  "new_items": [
+    "$550    [  5 提交] [有地区分会] Best Ukrainian Student Projects – Dev3Pack Hackathon"
+  ],
   "global_candidates": [
-    "$500    [ 32 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet",
-    "$5000   [ 90 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000",
-    "$450    [119 提交] 2026-12-05 | Create an Engaging X Thread Introducing Aqevu",
-    "$500    [154 提交] 2026-12-07 | Publish CapsGame Review for Solana Audience (Video o",
-    "$500    [363 提交] 2026-12-07 | Create & Earn: Explore TokenPocket’s Transfer Featur",
-    "$13000  [382 提交] 2026-12-13 | The Raenest Global Bounty - Writing, Video & Animati",
-    "$200    [456 提交] 2026-12-02 | Create Content About KriptoK · 200 USDC Creator Chal",
-    "$250    [851 提交] 2026-12-14 | Create an Engaging X Thread Introducing Anna AI Mess"
+    "$550    [  5 提交] [有地区分会] Best Ukrainian Student Projects – Dev3Pack Hackathon",
+    "$500    [ 34 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet",
+    "$5000   [ 91 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000",
+    "$500    [172 提交] 2026-12-07 | Publish CapsGame Review for Solana Audience (Video o",
+    "$450    [219 提交] 2026-12-05 | Create an Engaging X Thread Introducing Aqevu",
+    "$13000  [410 提交] 2026-12-13 | The Raenest Global Bounty - Writing, Video & Animati",
+    "$500    [433 提交] 2026-12-07 | Create & Earn: Explore TokenPocket’s Transfer Featur",
+    "$250    [889 提交] 2026-12-14 | Create an Engaging X Thread Introducing Anna AI Mess"
   ],
   "repo": "https://github.com/HCTDIP/corps-jobs"
 }
