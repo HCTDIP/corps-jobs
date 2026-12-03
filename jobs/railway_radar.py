@@ -63,6 +63,11 @@ def score(item):
     return s, notes
 
 
+def hot_count(hot, new):
+    """Return the number of unique bounty entries among hot and new lists."""
+    return len({(x.get("h") or "") for x in hot} | {(x.get("h") or "") for x in new})
+
+
 def main():
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
@@ -101,7 +106,7 @@ def main():
     if not hot:
         print("  0 条值得抢")
     # 供 workflow 判是否需要开 issue
-    open(os.path.join(ROOT, "reports", "_hot_count.txt"), "w").write(str(len(hot) + len(new)))
+    open(os.path.join(ROOT, "reports", "_hot_count.txt"), "w").write(str(hot_count(hot, new)))
     return 0
 
 
