@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T15:23:01.321907+00:00",
+ "at": "2026-12-04T22:44:51.236715+00:00",
  "total": 29,
  "hot": [
   {
@@ -14,35 +14,29 @@
  ],
  "new": [
   {
-   "h": "/questions/login-route-serves-unstyled-html-fragme-03dba081",
-   "t": "/login route serves unstyled HTML fragment on every deploy — service bhavya-ai (project: adventurous-harmony)",
+   "h": "/questions/network-access-issue-on-glo-network-nige-69efdc12",
+   "t": "Network Access Issue on GLO Network Nigeria $10 0 replies 1y by neliuszeus",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/edge-ips-153-52-255-98-and-118-drop-abo-3eccc597",
-   "t": "Edge IPs 153.52.255.98 and .118 drop about half of connections from Egypt (.127 is fine)",
-   "score": 2,
+   "h": "/questions/intermittent-200-ms-egress-latency-from-898b16ff",
+   "t": "Intermittent ~200 ms egress latency from asia-southeast1 to Cloudflare (Supabase)",
+   "score": -2,
    "notes": [
-    "竞争低"
+    "竞争低",
+    "⚠平台基建/已解"
    ]
   },
   {
-   "h": "/questions/does-an-ordinary-railway-service-support-bbd4008a",
-   "t": "Does an ordinary Railway service support non-root Chrome with its OS sandbox enabled?",
-   "score": 2,
+   "h": "/questions/critical-bun-backend-on-railway-memor-9471c2fc",
+   "t": "Critical: Bun backend on Railway — memory growth, frequent request hangs/timeouts, slow/stuck deploys",
+   "score": -2,
    "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/custom-domains-conflict-and-trusted-prox-76fe496e",
-   "t": "Custom domains conflict and trusted proxy headers – SEVEN SOFT FACTURACIÓN",
-   "score": 2,
-   "notes": [
-    "竞争低"
+    "竞争低",
+    "⚠平台基建/已解"
    ]
   }
  ],
@@ -57,8 +51,32 @@
    ]
   },
   {
+   "h": "/questions/network-access-issue-on-glo-network-nige-69efdc12",
+   "t": "Network Access Issue on GLO Network Nigeria $10 0 replies 1y by neliuszeus",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/login-route-serves-unstyled-html-fragme-03dba081",
    "t": "/login route serves unstyled HTML fragment on every deploy — service bhavya-ai (project: adventurous-harmony)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/all-requests-to-python-service-502-with-3f1570ef",
+   "t": "All requests to python service 502 with no logs available",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/does-an-ordinary-railway-service-support-bbd4008a",
+   "t": "Does an ordinary Railway service support non-root Chrome with its OS sandbox enabled?",
    "score": 2,
    "notes": [
     "竞争低"
@@ -89,14 +107,6 @@
    ]
   },
   {
-   "h": "/questions/does-an-ordinary-railway-service-support-bbd4008a",
-   "t": "Does an ordinary Railway service support non-root Chrome with its OS sandbox enabled?",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/custom-domains-conflict-and-trusted-prox-76fe496e",
    "t": "Custom domains conflict and trusted proxy headers – SEVEN SOFT FACTURACIÓN",
    "score": 2,
@@ -107,30 +117,6 @@
   {
    "h": "/questions/i-m-losing-my-mind-trying-to-get-private-d7e9fab8",
    "t": "I'm losing my mind trying to get private networking to work.",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/hello-my-telegram-bot-cannot-connect-to-705c11e9",
-   "t": "Hello. My Telegram bot cannot connect to Railway PostgreSQL from Yandex Cloud Functions.",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/crash-9e903787",
-   "t": "crash",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/bot-crahsed-741e3c73",
-   "t": "bot crahsed",
    "score": 2,
    "notes": [
     "竞争低"
@@ -182,6 +168,24 @@
    ]
   },
   {
+   "h": "/questions/intermittent-200-ms-egress-latency-from-898b16ff",
+   "t": "Intermittent ~200 ms egress latency from asia-southeast1 to Cloudflare (Supabase)",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/critical-bun-backend-on-railway-memor-9471c2fc",
+   "t": "Critical: Bun backend on Railway — memory growth, frequent request hangs/timeouts, slow/stuck deploys",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
    "h": "/questions/request-for-csr-certificate-signing-req-6c07d2db",
    "t": "Request for CSR (Certificate Signing Request) for Custom SSL Setup $10 1 reply 9m by mythoslabsinc",
    "score": -3,
@@ -204,15 +208,6 @@
   {
    "h": "/questions/old-vite-bundle-will-not-update-fb90594e",
    "t": "Old Vite Bundle will not update $10 5 replies 10m by mammawrites",
-   "score": -4,
-   "notes": [
-    "陈旧",
-    "已5回复"
-   ]
-  },
-  {
-   "h": "/questions/all-requests-to-python-service-502-with-3f1570ef",
-   "t": "All requests to python service 502 with no logs available $30 5 replies 10m by Anonymous",
    "score": -4,
    "notes": [
     "陈旧",
