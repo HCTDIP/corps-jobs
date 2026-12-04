@@ -1,6 +1,6 @@
 {
- "at": "2026-12-03T03:08:41.427681+00:00",
- "total": 29,
+ "at": "2026-12-04T04:49:49.805225+00:00",
+ "total": 25,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -10,75 +10,55 @@
     "竞争低",
     "提问·配置型"
    ]
-  },
-  {
-   "h": "/questions/private-networking-timeout-between-front-cc97b8db",
-   "t": "Private Networking timeout between Frontend (Nginx) and API Gateway after deployment",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
-   "t": "Non-root runtime and persistent volume permissions",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
   }
  ],
  "new": [
   {
-   "h": "/questions/private-networking-timeout-between-front-cc97b8db",
-   "t": "Private Networking timeout between Frontend (Nginx) and API Gateway after deployment",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/headless-chrome-timing-out-on-access-to-e3057094",
-   "t": "Headless Chrome timing out on access to .gov website (but works fine outside Railway)",
+   "h": "/questions/i-m-losing-my-mind-trying-to-get-private-d7e9fab8",
+   "t": "I'm losing my mind trying to get private networking to work.",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/postgres-tcp-proxy-refuses-connections-8f057ba3",
-   "t": "Postgres TCP proxy refuses connections (private networking works)",
+   "h": "/questions/my-service-hq-premium-keeps-crushing-it-c6d7ba2b",
+   "t": "My service HQ PREMIUM keeps crushing it has been running well everyday but some hours today it just became silent",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/what-does-linking-a-service-to-a-public-a137be7d",
-   "t": "What does linking a service to a public support thread disclose?",
+   "h": "/questions/simple-solution-to-show-request-headers-65083402",
+   "t": "Simple solution to show request headers",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/infra-error-resource-busy-or-locked-5ba7b388",
-   "t": "Infra error - Resource busy or locked",
+   "h": "/questions/hello-my-telegram-bot-cannot-connect-to-705c11e9",
+   "t": "Hello. My Telegram bot cannot connect to Railway PostgreSQL from Yandex Cloud Functions.",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/intermittent-200-ms-egress-latency-from-898b16ff",
-   "t": "Intermittent ~200 ms egress latency from asia-southeast1 to Cloudflare (Supabase)",
-   "score": -2,
+   "h": "/questions/crash-9e903787",
+   "t": "crash",
+   "score": 2,
    "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/bot-crahsed-741e3c73",
+   "t": "bot crahsed",
+   "score": 2,
+   "notes": [
+    "竞争低"
    ]
   }
  ],
@@ -93,74 +73,48 @@
    ]
   },
   {
-   "h": "/questions/private-networking-timeout-between-front-cc97b8db",
-   "t": "Private Networking timeout between Frontend (Nginx) and API Gateway after deployment",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
-   "t": "Non-root runtime and persistent volume permissions",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/headless-chrome-timing-out-on-access-to-e3057094",
-   "t": "Headless Chrome timing out on access to .gov website (but works fine outside Railway)",
+   "h": "/questions/i-m-losing-my-mind-trying-to-get-private-d7e9fab8",
+   "t": "I'm losing my mind trying to get private networking to work.",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/postgres-tcp-proxy-refuses-connections-8f057ba3",
-   "t": "Postgres TCP proxy refuses connections (private networking works)",
+   "h": "/questions/my-service-hq-premium-keeps-crushing-it-c6d7ba2b",
+   "t": "My service HQ PREMIUM keeps crushing it has been running well everyday but some hours today it just became silent",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/what-does-linking-a-service-to-a-public-a137be7d",
-   "t": "What does linking a service to a public support thread disclose?",
+   "h": "/questions/simple-solution-to-show-request-headers-65083402",
+   "t": "Simple solution to show request headers",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/infra-error-resource-busy-or-locked-5ba7b388",
-   "t": "Infra error - Resource busy or locked",
+   "h": "/questions/hello-my-telegram-bot-cannot-connect-to-705c11e9",
+   "t": "Hello. My Telegram bot cannot connect to Railway PostgreSQL from Yandex Cloud Functions.",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/how-to-move-s3-storage-from-one-project-8bbdc077",
-   "t": "How to move S3 storage from one project to another",
+   "h": "/questions/crash-9e903787",
+   "t": "crash",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/add-proxy-b186aaf6",
-   "t": "Add Proxy",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/helping-with-setup-my-project-c5999f4c",
-   "t": "Helping with setup my project",
+   "h": "/questions/bot-crahsed-741e3c73",
+   "t": "bot crahsed",
    "score": 2,
    "notes": [
     "竞争低"
@@ -203,8 +157,8 @@
    ]
   },
   {
-   "h": "/questions/intermittent-200-ms-egress-latency-from-898b16ff",
-   "t": "Intermittent ~200 ms egress latency from asia-southeast1 to Cloudflare (Supabase)",
+   "h": "/questions/replicating-app-postgres-c46b25c6",
+   "t": "SLOW as, unusable! $20 0 replies 1y by matt1260",
    "score": -2,
    "notes": [
     "竞争低",
@@ -321,16 +275,6 @@
   {
    "h": "/questions/subject-build-failing-java-script-heap-81db8363",
    "t": "Subject: Build Failing FIXED!!! $10 0 replies 10m by jeffkompon",
-   "score": -5,
-   "notes": [
-    "陈旧",
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/replicating-app-postgres-c46b25c6",
-   "t": "SLOW as, unusable! $20 0 replies 10m by matt1260",
    "score": -5,
    "notes": [
     "陈旧",
