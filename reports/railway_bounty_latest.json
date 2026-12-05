@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T22:44:51.236715+00:00",
+ "at": "2026-12-05T08:27:43.612481+00:00",
  "total": 29,
  "hot": [
   {
@@ -10,29 +10,46 @@
     "竞争低",
     "提问·配置型"
    ]
+  },
+  {
+   "h": "/questions/build-behaviour-of-a-staged-variable-dep-9ed5dbd0",
+   "t": "Build behaviour of a staged variable deploy on a CLI-uploaded service with a GitHub repo connected (auto-deploy off)",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
   }
  ],
  "new": [
   {
-   "h": "/questions/network-access-issue-on-glo-network-nige-69efdc12",
-   "t": "Network Access Issue on GLO Network Nigeria $10 0 replies 1y by neliuszeus",
+   "h": "/questions/build-behaviour-of-a-staged-variable-dep-9ed5dbd0",
+   "t": "Build behaviour of a staged variable deploy on a CLI-uploaded service with a GitHub repo connected (auto-deploy off)",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/manually-control-pr-preview-builds-from-1d720b9c",
+   "t": "Manually control PR preview builds from GHA $20 1 reply 1y by thazhemadam",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/intermittent-200-ms-egress-latency-from-898b16ff",
-   "t": "Intermittent ~200 ms egress latency from asia-southeast1 to Cloudflare (Supabase)",
-   "score": -2,
+   "h": "/questions/need-to-migrate-saas-application-to-rail-ae142a02",
+   "t": "Need to migrate Saas Application to railway $10 1 reply 1y by Anonymous",
+   "score": 2,
    "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
+    "竞争低"
    ]
   },
   {
-   "h": "/questions/critical-bun-backend-on-railway-memor-9471c2fc",
-   "t": "Critical: Bun backend on Railway — memory growth, frequent request hangs/timeouts, slow/stuck deploys",
+   "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
+   "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
    "score": -2,
    "notes": [
     "竞争低",
@@ -51,8 +68,41 @@
    ]
   },
   {
+   "h": "/questions/build-behaviour-of-a-staged-variable-dep-9ed5dbd0",
+   "t": "Build behaviour of a staged variable deploy on a CLI-uploaded service with a GitHub repo connected (auto-deploy off)",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
    "h": "/questions/network-access-issue-on-glo-network-nige-69efdc12",
    "t": "Network Access Issue on GLO Network Nigeria $10 0 replies 1y by neliuszeus",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/manually-control-pr-preview-builds-from-1d720b9c",
+   "t": "Manually control PR preview builds from GHA $20 1 reply 1y by thazhemadam",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/need-to-migrate-saas-application-to-rail-ae142a02",
+   "t": "Need to migrate Saas Application to railway $10 1 reply 1y by Anonymous",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/i-am-facing-problem-with-deploying-a-wro-f9cd5ada",
+   "t": "I am facing problem when deploying a wrodpress template.",
    "score": 2,
    "notes": [
     "竞争低"
@@ -91,38 +141,6 @@
    ]
   },
   {
-   "h": "/questions/simple-solution-to-show-request-headers-65083402",
-   "t": "Simple solution to show request headers",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/my-service-hq-premium-keeps-crushing-it-c6d7ba2b",
-   "t": "My service HQ PREMIUM keeps crushing it has been running well everyday but some hours today it just became silent",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/custom-domains-conflict-and-trusted-prox-76fe496e",
-   "t": "Custom domains conflict and trusted proxy headers – SEVEN SOFT FACTURACIÓN",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/i-m-losing-my-mind-trying-to-get-private-d7e9fab8",
-   "t": "I'm losing my mind trying to get private networking to work.",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/selective-connectivity-issue-dns-resolu-3612b603",
    "t": "Selective Connectivity Issue: DNS Resolution/Routing Failure for specific Static IPs on priori-staging.up.railway.app $10 1 reply 10m by admin-renaissa",
    "score": -1,
@@ -150,17 +168,44 @@
    ]
   },
   {
-   "h": "/questions/i-am-facing-problem-with-deploying-a-wro-f9cd5ada",
-   "t": "I am facing problem when deploying a wrodpress template. $10 1 reply 10m by thompsonkylaw",
-   "score": -1,
+   "h": "/questions/subject-build-failing-java-script-heap-81db8363",
+   "t": "Subject: Build Failing FIXED!!! $10 0 replies 1y by jeffkompon",
+   "score": -2,
    "notes": [
-    "陈旧",
-    "竞争低"
+    "竞争低",
+    "⚠平台基建/已解"
    ]
   },
   {
    "h": "/questions/replicating-app-postgres-c46b25c6",
    "t": "SLOW as, unusable! $20 0 replies 1y by matt1260",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
+   "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/per-request-ingress-metadata-required-fo-c2c61b5a",
+   "t": "Per-request ingress metadata required for HMRC fraud-prevention headers",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/production-impact-anycast-edge-misrout-f6aaed54",
+   "t": "Anycast edge misrouting from Hetzner AS24940 — every DB query +180ms",
    "score": -2,
    "notes": [
     "竞争低",
@@ -224,26 +269,6 @@
    ]
   },
   {
-   "h": "/questions/production-impact-anycast-edge-misrout-f6aaed54",
-   "t": "Anycast edge misrouting from Hetzner AS24940 — every DB query +180ms $20 2 replies 3m by yigittekelioglu",
-   "score": -5,
-   "notes": [
-    "陈旧",
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/per-request-ingress-metadata-required-fo-c2c61b5a",
-   "t": "Per-request ingress metadata required for HMRC fraud-prevention headers $20 2 replies 5m by raullomelino",
-   "score": -5,
-   "notes": [
-    "陈旧",
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
    "h": "/questions/deploy-nodes-cannot-reach-internal-regis-dfbe538a",
    "t": "Deploy nodes cannot reach internal registry (us-west2) — service offline $10 1 reply 8m by bmetcalf21",
    "score": -5,
@@ -276,16 +301,6 @@
   {
    "h": "/questions/build-failing-because-npm-dependencies-a-4607a810",
    "t": "Build failing because npm dependencies aren't being installed properly $10 2 replies 10m by davekaro",
-   "score": -5,
-   "notes": [
-    "陈旧",
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/subject-build-failing-java-script-heap-81db8363",
-   "t": "Subject: Build Failing FIXED!!! $10 0 replies 10m by jeffkompon",
    "score": -5,
    "notes": [
     "陈旧",
