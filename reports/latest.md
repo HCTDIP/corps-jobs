@@ -1,13 +1,13 @@
-=== 外部赏金扫描 2026-12-05T23:39Z（第 222 轮）===
+=== 外部赏金扫描 2026-12-06T04:59Z（第 223 轮）===
 Superteam 开放任务: 7 | 本轮新增: 0
 
 💰 当前所有「疑似无地区限制 + 赏金 >=$100」（提交越少越值得抢）:
   $500    [ 34 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet
   $5000   [ 92 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000 
-  $500    [240 提交] 2026-12-07 | Publish CapsGame Review for Solana Audience (Video o
-  $13000  [471 提交] 2026-12-13 | The Raenest Global Bounty - Writing, Video & Animati
-  $500    [593 提交] 2026-12-07 | Create & Earn: Explore TokenPocket’s Transfer Featur
-  $250    [965 提交] 2026-12-14 | Create an Engaging X Thread Introducing Anna AI Mess
+  $500    [246 提交] 2026-12-07 | Publish CapsGame Review for Solana Audience (Video o
+  $13000  [473 提交] 2026-12-13 | The Raenest Global Bounty - Writing, Video & Animati
+  $500    [611 提交] 2026-12-07 | Create & Earn: Explore TokenPocket’s Transfer Featur
+  $250    [973 提交] 2026-12-14 | Create an Engaging X Thread Introducing Anna AI Mess
 
 ⚠️  提醒：global_ok 只是「sponsor 没有地区分会」，真限制要读任务描述确认
 
