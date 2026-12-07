@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T08:57:50.274161+00:00",
+ "at": "2026-12-07T23:18:20.681184+00:00",
  "total": 27,
  "hot": [
   {
@@ -21,7 +21,16 @@
    ]
   }
  ],
- "new": [],
+ "new": [
+  {
+   "h": "/questions/trying-to-upload-my-app-not-sure-how-on-b8779821",
+   "t": "Trying to upload my app not sure how on my galaxy A7 lite $10 1 reply 1y by boswellmike68-bot",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  }
+ ],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -74,6 +83,22 @@
    ]
   },
   {
+   "h": "/questions/trying-to-upload-my-app-not-sure-how-on-b8779821",
+   "t": "Trying to upload my app not sure how on my galaxy A7 lite $10 1 reply 1y by boswellmike68-bot",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/running-container-does-not-match-the-ima-925392ba",
+   "t": "Running container does not match the image built from our Dockerfile",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/max-connections-on-postgres-bc6b5a56",
    "t": "max_connections on Postgres",
    "score": 2,
@@ -106,11 +131,13 @@
    ]
   },
   {
-   "h": "/questions/running-container-does-not-match-the-ima-925392ba",
-   "t": "Running container does not match the image built from our Dockerfile",
-   "score": 2,
+   "h": "/questions/request-for-csr-certificate-signing-req-6c07d2db",
+   "t": "Request for CSR (Certificate Signing Request) for Custom SSL Setup",
+   "score": 0,
    "notes": [
-    "竞争低"
+    "竞争低",
+    "⚠平台基建/已解",
+    "提问·配置型"
    ]
   },
   {
@@ -138,6 +165,14 @@
    "notes": [
     "陈旧",
     "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/min-io-service-is-down-after-a-service-re-b377b6fe",
+   "t": "MinIO service is down after a service restart and not coming up again! $20 3 replies 1y by Anonymous",
+   "score": -1,
+   "notes": [
+    "已3回复"
    ]
   },
   {
@@ -177,26 +212,6 @@
    ]
   },
   {
-   "h": "/questions/point-in-time-recovery-backup-restore-08522372",
-   "t": "Point-in-time recovery / backup restore for a Postgres service — recover rows deleted from sessions / session_events",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/request-for-csr-certificate-signing-req-6c07d2db",
-   "t": "Request for CSR (Certificate Signing Request) for Custom SSL Setup $10 1 reply 9m by mythoslabsinc",
-   "score": -3,
-   "notes": [
-    "陈旧",
-    "竞争低",
-    "⚠平台基建/已解",
-    "提问·配置型"
-   ]
-  },
-  {
    "h": "/questions/this-deployment-is-temporarily-paused-b-ca412865",
    "t": "This deployment is temporarily paused bom1::9bkln-1770210017515-a5451162c08f $10 3 replies 10m by nirala96",
    "score": -4,
@@ -221,15 +236,6 @@
    "notes": [
     "陈旧",
     "已5回复"
-   ]
-  },
-  {
-   "h": "/questions/min-io-service-is-down-after-a-service-re-b377b6fe",
-   "t": "MinIO service is down after a service restart and not coming up again! $20 3 replies 10m by Anonymous",
-   "score": -4,
-   "notes": [
-    "陈旧",
-    "已3回复"
    ]
   },
   {
