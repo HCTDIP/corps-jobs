@@ -1,15 +1,18 @@
 {
-  "at": "2026-12-07T05:25Z",
-  "runs": 226,
+  "at": "2026-12-07T17:58Z",
+  "runs": 227,
   "open_total": 6,
-  "new_count": 0,
-  "new_items": [],
+  "new_count": 1,
+  "new_items": [
+    "$350    [  4 提交] [无地区限制] Write the Best X Thread or Article About Corium"
+  ],
   "global_candidates": [
-    "$500    [ 35 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet",
+    "$350    [  4 提交] [无地区限制] Write the Best X Thread or Article About Corium",
+    "$350    [  4 提交] 2026-12-14 | Write the Best X Thread or Article About Corium",
+    "$500    [ 36 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet",
     "$5000   [ 94 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000",
-    "$500    [281 提交] 2026-12-07 | Publish CapsGame Review for Solana Audience (Video o",
-    "$13000  [493 提交] 2026-12-13 | The Raenest Global Bounty - Writing, Video & Animati",
-    "$250    [1018 提交] 2026-12-14 | Create an Engaging X Thread Introducing Anna AI Mess"
+    "$13000  [502 提交] 2026-12-13 | The Raenest Global Bounty - Writing, Video & Animati",
+    "$250    [1042 提交] 2026-12-14 | Create an Engaging X Thread Introducing Anna AI Mess"
   ],
   "repo": "https://github.com/HCTDIP/corps-jobs"
 }
