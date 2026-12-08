@@ -1,10 +1,19 @@
 {
- "at": "2026-12-07T23:18:20.681184+00:00",
- "total": 27,
+ "at": "2026-12-08T11:17:43.447917+00:00",
+ "total": 28,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
    "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
+   "t": "Supported maintenance workflow for an existing Strapi service",
    "score": 4,
    "notes": [
     "竞争低",
@@ -23,8 +32,25 @@
  ],
  "new": [
   {
-   "h": "/questions/trying-to-upload-my-app-not-sure-how-on-b8779821",
-   "t": "Trying to upload my app not sure how on my galaxy A7 lite $10 1 reply 1y by boswellmike68-bot",
+   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
+   "t": "Supported maintenance workflow for an existing Strapi service",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/add-proxy-b186aaf6",
+   "t": "Add Proxy",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/all-uploads-to-post-upload-failing-with-b20d7879",
+   "t": "All uploads to POST /upload failing with 499 since this morning, live service",
    "score": 2,
    "notes": [
     "竞争低"
@@ -35,6 +61,15 @@
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
    "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
+   "t": "Supported maintenance workflow for an existing Strapi service",
    "score": 4,
    "notes": [
     "竞争低",
@@ -91,6 +126,30 @@
    ]
   },
   {
+   "h": "/questions/add-proxy-b186aaf6",
+   "t": "Add Proxy",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/railway-support-custom-seccomp-profile-e9e02ebf",
+   "t": "Railway Support – Custom Seccomp Profile Support for OpenBot Electron Sandbox",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/all-uploads-to-post-upload-failing-with-b20d7879",
+   "t": "All uploads to POST /upload failing with 499 since this morning, live service",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/running-container-does-not-match-the-ima-925392ba",
    "t": "Running container does not match the image built from our Dockerfile",
    "score": 2,
@@ -109,22 +168,6 @@
   {
    "h": "/questions/docker-image-digest-verification-48f24782",
    "t": "Docker image digest verification",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/digest-pinned-ghcr-image-empty-service-bbb54459",
-   "t": "Digest-pinned GHCR image: empty-service setup and deployment triggers",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/railway-support-custom-seccomp-profile-e9e02ebf",
-   "t": "Railway Support – Custom Seccomp Profile Support for OpenBot Electron Sandbox",
    "score": 2,
    "notes": [
     "竞争低"
@@ -196,15 +239,6 @@
   {
    "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
    "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/deploy-nodes-cannot-reach-internal-regis-dfbe538a",
-   "t": "Deploy nodes cannot reach internal registry (us-west2) — service offline",
    "score": -2,
    "notes": [
     "竞争低",
