@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T11:17:43.447917+00:00",
+ "at": "2026-12-08T23:47:29.655912+00:00",
  "total": 28,
  "hot": [
   {
@@ -12,17 +12,8 @@
    ]
   },
   {
-   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
-   "t": "Supported maintenance workflow for an existing Strapi service",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/docker-image-digest-pinning-across-envir-b7bc22aa",
-   "t": "Docker image digest pinning across environment-variable redeploys",
+   "h": "/questions/paperclip-zero-config-deployment-fails-49d170a8",
+   "t": "Paperclip (Zero Config) deployment fails twice with Infrastructure Error",
    "score": 4,
    "notes": [
     "竞争低",
@@ -32,8 +23,8 @@
  ],
  "new": [
   {
-   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
-   "t": "Supported maintenance workflow for an existing Strapi service",
+   "h": "/questions/paperclip-zero-config-deployment-fails-49d170a8",
+   "t": "Paperclip (Zero Config) deployment fails twice with Infrastructure Error",
    "score": 4,
    "notes": [
     "竞争低",
@@ -41,16 +32,32 @@
    ]
   },
   {
-   "h": "/questions/add-proxy-b186aaf6",
-   "t": "Add Proxy",
+   "h": "/questions/resource-limit-exceeded-need-usage-res-6b2b5531",
+   "t": "Resource Limit Exceeded - Need Usage Reset $10 2 replies 1y by chahaans-tech",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/all-uploads-to-post-upload-failing-with-b20d7879",
-   "t": "All uploads to POST /upload failing with 499 since this morning, live service",
+   "h": "/questions/uploads-above-125mb-blocked-with-bare-4-477ca476",
+   "t": "Uploads above ~125MB blocked with bare 403 \"Forbidden\" — Cloudflare-style body size limit on edge, undocumented",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/can-hobby-show-when-an-idle-tcp-connecti-7de9a5cc",
+   "t": "Can Hobby show when an idle TCP connection to a replica closed?",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/how-to-move-s3-storage-from-one-project-8bbdc077",
+   "t": "How to move S3 storage from one project to another",
    "score": 2,
    "notes": [
     "竞争低"
@@ -68,17 +75,8 @@
    ]
   },
   {
-   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
-   "t": "Supported maintenance workflow for an existing Strapi service",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/docker-image-digest-pinning-across-envir-b7bc22aa",
-   "t": "Docker image digest pinning across environment-variable redeploys",
+   "h": "/questions/paperclip-zero-config-deployment-fails-49d170a8",
+   "t": "Paperclip (Zero Config) deployment fails twice with Infrastructure Error",
    "score": 4,
    "notes": [
     "竞争低",
@@ -126,16 +124,16 @@
    ]
   },
   {
-   "h": "/questions/add-proxy-b186aaf6",
-   "t": "Add Proxy",
+   "h": "/questions/resource-limit-exceeded-need-usage-res-6b2b5531",
+   "t": "Resource Limit Exceeded - Need Usage Reset $10 2 replies 1y by chahaans-tech",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/railway-support-custom-seccomp-profile-e9e02ebf",
-   "t": "Railway Support – Custom Seccomp Profile Support for OpenBot Electron Sandbox",
+   "h": "/questions/uploads-above-125mb-blocked-with-bare-4-477ca476",
+   "t": "Uploads above ~125MB blocked with bare 403 \"Forbidden\" — Cloudflare-style body size limit on edge, undocumented",
    "score": 2,
    "notes": [
     "竞争低"
@@ -150,24 +148,32 @@
    ]
   },
   {
-   "h": "/questions/running-container-does-not-match-the-ima-925392ba",
-   "t": "Running container does not match the image built from our Dockerfile",
+   "h": "/questions/can-hobby-show-when-an-idle-tcp-connecti-7de9a5cc",
+   "t": "Can Hobby show when an idle TCP connection to a replica closed?",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/max-connections-on-postgres-bc6b5a56",
-   "t": "max_connections on Postgres",
+   "h": "/questions/how-to-move-s3-storage-from-one-project-8bbdc077",
+   "t": "How to move S3 storage from one project to another",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/docker-image-digest-verification-48f24782",
-   "t": "Docker image digest verification",
+   "h": "/questions/add-proxy-b186aaf6",
+   "t": "Add Proxy",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/railway-support-custom-seccomp-profile-e9e02ebf",
+   "t": "Railway Support – Custom Seccomp Profile Support for OpenBot Electron Sandbox",
    "score": 2,
    "notes": [
     "竞争低"
@@ -246,6 +252,15 @@
    ]
   },
   {
+   "h": "/questions/volume-restore-button-not-working-load-a0e52a31",
+   "t": "Volume restore button not working - loads project instead",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
    "h": "/questions/this-deployment-is-temporarily-paused-b-ca412865",
    "t": "This deployment is temporarily paused bom1::9bkln-1770210017515-a5451162c08f $10 3 replies 10m by nirala96",
    "score": -4,
@@ -270,16 +285,6 @@
    "notes": [
     "陈旧",
     "已5回复"
-   ]
-  },
-  {
-   "h": "/questions/volume-restore-button-not-working-load-a0e52a31",
-   "t": "Volume restore button not working - loads project instead $10 1 reply 9m by mosatiii",
-   "score": -5,
-   "notes": [
-    "陈旧",
-    "竞争低",
-    "⚠平台基建/已解"
    ]
   },
   {
