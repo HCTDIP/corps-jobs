@@ -1,10 +1,19 @@
 {
- "at": "2026-12-08T23:47:29.655912+00:00",
- "total": 28,
+ "at": "2026-12-09T11:59:39.251394+00:00",
+ "total": 29,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
    "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
+   "t": "Non-root runtime and persistent volume permissions",
    "score": 4,
    "notes": [
     "竞争低",
@@ -23,8 +32,8 @@
  ],
  "new": [
   {
-   "h": "/questions/paperclip-zero-config-deployment-fails-49d170a8",
-   "t": "Paperclip (Zero Config) deployment fails twice with Infrastructure Error",
+   "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
+   "t": "Non-root runtime and persistent volume permissions",
    "score": 4,
    "notes": [
     "竞争低",
@@ -32,32 +41,32 @@
    ]
   },
   {
-   "h": "/questions/resource-limit-exceeded-need-usage-res-6b2b5531",
-   "t": "Resource Limit Exceeded - Need Usage Reset $10 2 replies 1y by chahaans-tech",
+   "h": "/questions/deployment-fails-at-deploy-creating-c-c7e9197e",
+   "t": "Deployment fails at “Deploy / Creating containers” (Build succeeds, no runtime logs, start command from railway.toml) $10 0 replies 1y by mavseb-bot",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/uploads-above-125mb-blocked-with-bare-4-477ca476",
-   "t": "Uploads above ~125MB blocked with bare 403 \"Forbidden\" — Cloudflare-style body size limit on edge, undocumented",
+   "h": "/questions/security-concerns-arising-from-running-c-a9503ef2",
+   "t": "Security concerns arising from running container as root with RAILWAY_RUN_UID=0",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/can-hobby-show-when-an-idle-tcp-connecti-7de9a5cc",
-   "t": "Can Hobby show when an idle TCP connection to a replica closed?",
+   "h": "/questions/up-railway-app-unreachable-from-iraqi-9f540b13",
+   "t": "*.up.railway.app unreachable from Iraqi mobile networks since early November",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/how-to-move-s3-storage-from-one-project-8bbdc077",
-   "t": "How to move S3 storage from one project to another",
+   "h": "/questions/deploy-crash-3c0d1f98",
+   "t": "deploy crash PLS HELP",
    "score": 2,
    "notes": [
     "竞争低"
@@ -68,6 +77,15 @@
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
    "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
+   "t": "Non-root runtime and persistent volume permissions",
    "score": 4,
    "notes": [
     "竞争低",
@@ -132,6 +150,46 @@
    ]
   },
   {
+   "h": "/questions/deployment-fails-at-deploy-creating-c-c7e9197e",
+   "t": "Deployment fails at “Deploy / Creating containers” (Build succeeds, no runtime logs, start command from railway.toml) $10 0 replies 1y by mavseb-bot",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/security-concerns-arising-from-running-c-a9503ef2",
+   "t": "Security concerns arising from running container as root with RAILWAY_RUN_UID=0",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/up-railway-app-unreachable-from-iraqi-9f540b13",
+   "t": "*.up.railway.app unreachable from Iraqi mobile networks since early November",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/deploy-crash-3c0d1f98",
+   "t": "deploy crash PLS HELP",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/old-vite-bundle-will-not-update-fb90594e",
+   "t": "Old Vite Bundle will not update",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/uploads-above-125mb-blocked-with-bare-4-477ca476",
    "t": "Uploads above ~125MB blocked with bare 403 \"Forbidden\" — Cloudflare-style body size limit on edge, undocumented",
    "score": 2,
@@ -153,40 +211,6 @@
    "score": 2,
    "notes": [
     "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/how-to-move-s3-storage-from-one-project-8bbdc077",
-   "t": "How to move S3 storage from one project to another",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/add-proxy-b186aaf6",
-   "t": "Add Proxy",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/railway-support-custom-seccomp-profile-e9e02ebf",
-   "t": "Railway Support – Custom Seccomp Profile Support for OpenBot Electron Sandbox",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/request-for-csr-certificate-signing-req-6c07d2db",
-   "t": "Request for CSR (Certificate Signing Request) for Custom SSL Setup",
-   "score": 0,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解",
-    "提问·配置型"
    ]
   },
   {
@@ -267,15 +291,6 @@
    "notes": [
     "陈旧",
     "已3回复"
-   ]
-  },
-  {
-   "h": "/questions/old-vite-bundle-will-not-update-fb90594e",
-   "t": "Old Vite Bundle will not update $10 5 replies 10m by mammawrites",
-   "score": -4,
-   "notes": [
-    "陈旧",
-    "已5回复"
    ]
   },
   {
