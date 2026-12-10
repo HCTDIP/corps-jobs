@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T11:59:39.251394+00:00",
+ "at": "2026-12-10T03:41:18.926012+00:00",
  "total": 29,
  "hot": [
   {
@@ -12,6 +12,42 @@
    ]
   },
   {
+   "h": "/questions/pr-environment-names-truncation-8c9f8617",
+   "t": "PR Environment Names Truncation",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/edge-pop-iad1-forwards-railway-s-own-inf-182552e5",
+   "t": "Edge PoP iad1 forwards Railway's own infrastructure IP as client IP (X-Forwarded-For / X-Real-IP)",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/railway-iac-staging-environment-doesnt-w-9be651ea",
+   "t": "Railway IaC Staging environment doesnt work with github actions",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/config-as-code-iac-migration-railway-bab3852f",
+   "t": "Config as Code → IaC migration: railway.toml (NIXPACKS) vs actual Dockerfile build, and safe cutover order",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
    "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
    "t": "Non-root runtime and persistent volume permissions",
    "score": 4,
@@ -21,8 +57,8 @@
    ]
   },
   {
-   "h": "/questions/paperclip-zero-config-deployment-fails-49d170a8",
-   "t": "Paperclip (Zero Config) deployment fails twice with Infrastructure Error",
+   "h": "/questions/failed-to-solve-secret-client-not-found-43eaed5f",
+   "t": "failed to solve: secret Client not found",
    "score": 4,
    "notes": [
     "竞争低",
@@ -32,8 +68,8 @@
  ],
  "new": [
   {
-   "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
-   "t": "Non-root runtime and persistent volume permissions",
+   "h": "/questions/pr-environment-names-truncation-8c9f8617",
+   "t": "PR Environment Names Truncation",
    "score": 4,
    "notes": [
     "竞争低",
@@ -41,32 +77,52 @@
    ]
   },
   {
-   "h": "/questions/deployment-fails-at-deploy-creating-c-c7e9197e",
-   "t": "Deployment fails at “Deploy / Creating containers” (Build succeeds, no runtime logs, start command from railway.toml) $10 0 replies 1y by mavseb-bot",
+   "h": "/questions/edge-pop-iad1-forwards-railway-s-own-inf-182552e5",
+   "t": "Edge PoP iad1 forwards Railway's own infrastructure IP as client IP (X-Forwarded-For / X-Real-IP)",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/railway-iac-staging-environment-doesnt-w-9be651ea",
+   "t": "Railway IaC Staging environment doesnt work with github actions",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/config-as-code-iac-migration-railway-bab3852f",
+   "t": "Config as Code → IaC migration: railway.toml (NIXPACKS) vs actual Dockerfile build, and safe cutover order",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/failed-to-solve-secret-client-not-found-43eaed5f",
+   "t": "failed to solve: secret Client not found",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/application-failed-to-respond-502-a4ea564b",
+   "t": "Application failed to respond 502",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/security-concerns-arising-from-running-c-a9503ef2",
-   "t": "Security concerns arising from running container as root with RAILWAY_RUN_UID=0",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/up-railway-app-unreachable-from-iraqi-9f540b13",
-   "t": "*.up.railway.app unreachable from Iraqi mobile networks since early November",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/deploy-crash-3c0d1f98",
-   "t": "deploy crash PLS HELP",
+   "h": "/questions/custom-domains-conflict-and-trusted-prox-76fe496e",
+   "t": "Custom domains conflict and trusted proxy headers – SEVEN SOFT FACTURACIÓN",
    "score": 2,
    "notes": [
     "竞争低"
@@ -84,6 +140,42 @@
    ]
   },
   {
+   "h": "/questions/pr-environment-names-truncation-8c9f8617",
+   "t": "PR Environment Names Truncation",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/edge-pop-iad1-forwards-railway-s-own-inf-182552e5",
+   "t": "Edge PoP iad1 forwards Railway's own infrastructure IP as client IP (X-Forwarded-For / X-Real-IP)",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/railway-iac-staging-environment-doesnt-w-9be651ea",
+   "t": "Railway IaC Staging environment doesnt work with github actions",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/config-as-code-iac-migration-railway-bab3852f",
+   "t": "Config as Code → IaC migration: railway.toml (NIXPACKS) vs actual Dockerfile build, and safe cutover order",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
    "h": "/questions/non-root-runtime-and-persistent-volume-p-004c75c5",
    "t": "Non-root runtime and persistent volume permissions",
    "score": 4,
@@ -93,8 +185,8 @@
    ]
   },
   {
-   "h": "/questions/paperclip-zero-config-deployment-fails-49d170a8",
-   "t": "Paperclip (Zero Config) deployment fails twice with Infrastructure Error",
+   "h": "/questions/failed-to-solve-secret-client-not-found-43eaed5f",
+   "t": "failed to solve: secret Client not found",
    "score": 4,
    "notes": [
     "竞争低",
@@ -158,14 +250,6 @@
    ]
   },
   {
-   "h": "/questions/security-concerns-arising-from-running-c-a9503ef2",
-   "t": "Security concerns arising from running container as root with RAILWAY_RUN_UID=0",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/up-railway-app-unreachable-from-iraqi-9f540b13",
    "t": "*.up.railway.app unreachable from Iraqi mobile networks since early November",
    "score": 2,
@@ -174,40 +258,24 @@
    ]
   },
   {
-   "h": "/questions/deploy-crash-3c0d1f98",
-   "t": "deploy crash PLS HELP",
+   "h": "/questions/application-failed-to-respond-502-a4ea564b",
+   "t": "Application failed to respond 502",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/old-vite-bundle-will-not-update-fb90594e",
-   "t": "Old Vite Bundle will not update",
+   "h": "/questions/custom-domains-conflict-and-trusted-prox-76fe496e",
+   "t": "Custom domains conflict and trusted proxy headers – SEVEN SOFT FACTURACIÓN",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/uploads-above-125mb-blocked-with-bare-4-477ca476",
-   "t": "Uploads above ~125MB blocked with bare 403 \"Forbidden\" — Cloudflare-style body size limit on edge, undocumented",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/all-uploads-to-post-upload-failing-with-b20d7879",
-   "t": "All uploads to POST /upload failing with 499 since this morning, live service",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/can-hobby-show-when-an-idle-tcp-connecti-7de9a5cc",
-   "t": "Can Hobby show when an idle TCP connection to a replica closed?",
+   "h": "/questions/security-concerns-arising-from-running-c-a9503ef2",
+   "t": "Security concerns arising from running container as root with RAILWAY_RUN_UID=0",
    "score": 2,
    "notes": [
     "竞争低"
@@ -269,15 +337,6 @@
   {
    "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
    "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/volume-restore-button-not-working-load-a0e52a31",
-   "t": "Volume restore button not working - loads project instead",
    "score": -2,
    "notes": [
     "竞争低",
