@@ -1,15 +1,21 @@
 {
-  "at": "2026-12-10T12:15Z",
-  "runs": 232,
-  "open_total": 6,
-  "new_count": 0,
-  "new_items": [],
+  "at": "2026-12-11T08:46Z",
+  "runs": 233,
+  "open_total": 8,
+  "new_count": 2,
+  "new_items": [
+    "$1000   [148 提交] [无地区限制] Create & Earn with Transit: Share Your Trading Experienc",
+    "$1000   [  0 提交] [有地区分会] Superteam UK Internships with Startups"
+  ],
   "global_candidates": [
-    "$500    [ 39 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet",
-    "$5000   [ 98 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000",
-    "$350    [163 提交] 2026-12-14 | Write the Best X Thread or Article About Corium",
-    "$13000  [586 提交] 2026-12-13 | The Raenest Global Bounty - Writing, Video & Animati",
-    "$250    [1118 提交] 2026-12-14 | Create an Engaging X Thread Introducing Anna AI Mess"
+    "$1000   [148 提交] [无地区限制] Create & Earn with Transit: Share Your Trading Experienc",
+    "$1000   [  0 提交] [有地区分会] Superteam UK Internships with Startups",
+    "$500    [ 40 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet",
+    "$5000   [102 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000",
+    "$1000   [148 提交] 2026-12-28 | Create & Earn with Transit: Share Your Trading Exper",
+    "$350    [252 提交] 2026-12-14 | Write the Best X Thread or Article About Corium",
+    "$13000  [646 提交] 2026-12-13 | The Raenest Global Bounty - Writing, Video & Animati",
+    "$250    [1165 提交] 2026-12-14 | Create an Engaging X Thread Introducing Anna AI Mess"
   ],
   "repo": "https://github.com/HCTDIP/corps-jobs"
 }
