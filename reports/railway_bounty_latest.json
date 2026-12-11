@@ -1,6 +1,6 @@
 {
- "at": "2026-12-10T18:57:51.647365+00:00",
- "total": 26,
+ "at": "2026-12-11T11:10:13.798674+00:00",
+ "total": 28,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -32,25 +32,16 @@
  ],
  "new": [
   {
-   "h": "/questions/how-to-obtain-railway-mysql-ca-certifica-dc02f0e3",
-   "t": "How to Obtain Railway MySQL CA Certificate for Secure TLS Connection",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/telegram-bot-suddenly-stopped-responding-5be760bf",
-   "t": "Telegram bot suddenly stopped responding",
+   "h": "/questions/bucket-can-not-access-issues-is-access-ef964860",
+   "t": "Bucket can not access. issues is access deny. $10 0 replies 1y by qijunf",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/local-ai-integration-with-railway-relay-9ac9f2b3",
-   "t": "Local AI integration with Railway relay",
+   "h": "/questions/outbound-ip-list-during-build-7506aac2",
+   "t": "Outbound IP List during Build $10 2 replies 1y by jefftier",
    "score": 2,
    "notes": [
     "竞争低"
@@ -142,6 +133,22 @@
    ]
   },
   {
+   "h": "/questions/bucket-can-not-access-issues-is-access-ef964860",
+   "t": "Bucket can not access. issues is access deny. $10 0 replies 1y by qijunf",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/outbound-ip-list-during-build-7506aac2",
+   "t": "Outbound IP List during Build $10 2 replies 1y by jefftier",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/telegram-bot-suddenly-stopped-responding-5be760bf",
    "t": "Telegram bot suddenly stopped responding",
    "score": 2,
@@ -226,8 +233,8 @@
    ]
   },
   {
-   "h": "/questions/replicating-app-postgres-c46b25c6",
-   "t": "SLOW as, unusable! $20 0 replies 1y by matt1260",
+   "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
+   "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
    "score": -2,
    "notes": [
     "竞争低",
@@ -235,8 +242,17 @@
    ]
   },
   {
-   "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
-   "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
+   "h": "/questions/replicating-app-postgres-c46b25c6",
+   "t": "SLOW as, unusable!",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/sudden-dns-issue-0f13d660",
+   "t": "Sudden DNS issue on production system",
    "score": -2,
    "notes": [
     "竞争低",
@@ -259,16 +275,6 @@
    "notes": [
     "陈旧",
     "已5回复"
-   ]
-  },
-  {
-   "h": "/questions/sudden-dns-issue-0f13d660",
-   "t": "Sudden DNS issue on production system $20 2 replies 10m by upd",
-   "score": -5,
-   "notes": [
-    "陈旧",
-    "竞争低",
-    "⚠平台基建/已解"
    ]
   },
   {
