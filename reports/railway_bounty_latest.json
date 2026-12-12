@@ -1,13 +1,13 @@
 {
- "at": "2026-12-12T06:09:50.701467+00:00",
- "total": 27,
+ "at": "2026-12-12T22:44:41.618420+00:00",
+ "total": 29,
  "hot": [
   {
    "h": "/questions/egress-to-hetzner-as24940-limited-to-ac5dd1e3",
-   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s $40 2 replies 16h by triks",
-   "score": 5,
+   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s $40 2 replies 1d by triks",
+   "score": 4,
    "notes": [
-    "数小时内",
+    "1天内",
     "竞争低"
    ]
   },
@@ -21,8 +21,8 @@
    ]
   },
   {
-   "h": "/questions/how-to-obtain-railway-mysql-ca-certifica-dc02f0e3",
-   "t": "How to Obtain Railway MySQL CA Certificate for Secure TLS Connection",
+   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
+   "t": "Supported maintenance workflow for an existing Strapi service",
    "score": 4,
    "notes": [
     "竞争低",
@@ -32,46 +32,79 @@
  ],
  "new": [
   {
-   "h": "/questions/egress-to-hetzner-as24940-limited-to-ac5dd1e3",
-   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s $40 2 replies 16h by triks",
-   "score": 5,
+   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
+   "t": "Supported maintenance workflow for an existing Strapi service",
+   "score": 4,
    "notes": [
-    "数小时内",
-    "竞争低"
+    "竞争低",
+    "提问·配置型"
    ]
   },
   {
-   "h": "/questions/generated-railway-domains-return-400-inv-92197e79",
-   "t": "Generated Railway domains return 400 Invalid Hostname",
+   "h": "/questions/outbound-ip-list-during-build-7506aac2",
+   "t": "Outbound IP List during Build $10 2 replies 1y by jefftier",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/singapore-service-traffic-from-aws-ap-s-4a7ed5c1",
-   "t": "Singapore service: traffic from AWS ap-southeast-1 (Vercel sin1) routed via Paris edge cdg1, +250–400 ms",
+   "h": "/questions/i-haven-t-received-the-code-to-log-into-4f10779e",
+   "t": "I haven't received the code to log into Telegram $10 1 reply 1y by mkhitaryanashot23",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/site-not-reachible-c0ec4ecb",
-   "t": "Site not reachible",
+   "h": "/questions/recurring-cname-changes-causing-producti-edec23e9",
+   "t": "Recurring CNAME Changes Causing Production Downtime $10 1 reply 1y by zabihimohsen",
    "score": 2,
    "notes": [
     "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/i-created-a-bucket-and-connected-to-djan-fe059e04",
+   "t": "I created a bucket and connected to django storage to save images",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/i-m-losing-my-mind-trying-to-get-private-d7e9fab8",
+   "t": "I'm losing my mind trying to get private networking to work.",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/i-created-a-bucket-and-connected-to-djan-7d1d58a6",
+   "t": "I created a bucket and connected to django storage to save images f $10 3 replies 1y by irvispano1",
+   "score": -1,
+   "notes": [
+    "已3回复"
+   ]
+  },
+  {
+   "h": "/questions/healthcheck-fails-although-the-app-is-up-909137e8",
+   "t": "Healthcheck fails although the app is up: no probe request reaches the container (2 deployments, staging)",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
    ]
   }
  ],
  "all": [
   {
    "h": "/questions/egress-to-hetzner-as24940-limited-to-ac5dd1e3",
-   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s $40 2 replies 16h by triks",
-   "score": 5,
+   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s $40 2 replies 1d by triks",
+   "score": 4,
    "notes": [
-    "数小时内",
+    "1天内",
     "竞争低"
    ]
   },
@@ -85,20 +118,12 @@
    ]
   },
   {
-   "h": "/questions/how-to-obtain-railway-mysql-ca-certifica-dc02f0e3",
-   "t": "How to Obtain Railway MySQL CA Certificate for Secure TLS Connection",
+   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
+   "t": "Supported maintenance workflow for an existing Strapi service",
    "score": 4,
    "notes": [
     "竞争低",
     "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/network-access-issue-on-glo-network-nige-69efdc12",
-   "t": "Network Access Issue on GLO Network Nigeria $10 0 replies 1y by neliuszeus",
-   "score": 2,
-   "notes": [
-    "竞争低"
    ]
   },
   {
@@ -142,32 +167,24 @@
    ]
   },
   {
-   "h": "/questions/deployment-fails-at-deploy-creating-c-c7e9197e",
-   "t": "Deployment fails at “Deploy / Creating containers” (Build succeeds, no runtime logs, start command from railway.toml) $10 0 replies 1y by mavseb-bot",
+   "h": "/questions/outbound-ip-list-during-build-7506aac2",
+   "t": "Outbound IP List during Build $10 2 replies 1y by jefftier",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/bucket-can-not-access-issues-is-access-ef964860",
-   "t": "Bucket can not access. issues is access deny. $10 0 replies 1y by qijunf",
+   "h": "/questions/i-haven-t-received-the-code-to-log-into-4f10779e",
+   "t": "I haven't received the code to log into Telegram $10 1 reply 1y by mkhitaryanashot23",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/generated-railway-domains-return-400-inv-92197e79",
-   "t": "Generated Railway domains return 400 Invalid Hostname",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/singapore-service-traffic-from-aws-ap-s-4a7ed5c1",
-   "t": "Singapore service: traffic from AWS ap-southeast-1 (Vercel sin1) routed via Paris edge cdg1, +250–400 ms",
+   "h": "/questions/recurring-cname-changes-causing-producti-edec23e9",
+   "t": "Recurring CNAME Changes Causing Production Downtime $10 1 reply 1y by zabihimohsen",
    "score": 2,
    "notes": [
     "竞争低"
@@ -190,8 +207,40 @@
    ]
   },
   {
-   "h": "/questions/application-failed-to-respond-502-a4ea564b",
-   "t": "Application failed to respond 502",
+   "h": "/questions/i-created-a-bucket-and-connected-to-djan-fe059e04",
+   "t": "I created a bucket and connected to django storage to save images",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/deployment-fails-at-deploy-creating-c-c7e9197e",
+   "t": "Deployment fails at “Deploy / Creating containers” (Build succeeds, no runtime logs, start command from railway.toml)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/bucket-can-not-access-issues-is-access-ef964860",
+   "t": "Bucket can not access. issues is access deny.",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/network-access-issue-on-glo-network-nige-69efdc12",
+   "t": "Network Access Issue on GLO Network Nigeria",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/i-m-losing-my-mind-trying-to-get-private-d7e9fab8",
+   "t": "I'm losing my mind trying to get private networking to work.",
    "score": 2,
    "notes": [
     "竞争低"
@@ -233,6 +282,14 @@
    ]
   },
   {
+   "h": "/questions/i-created-a-bucket-and-connected-to-djan-7d1d58a6",
+   "t": "I created a bucket and connected to django storage to save images f $10 3 replies 1y by irvispano1",
+   "score": -1,
+   "notes": [
+    "已3回复"
+   ]
+  },
+  {
    "h": "/questions/subject-build-failing-java-script-heap-81db8363",
    "t": "Subject: Build Failing FIXED!!! $10 0 replies 1y by jeffkompon",
    "score": -2,
@@ -242,26 +299,17 @@
    ]
   },
   {
+   "h": "/questions/healthcheck-fails-although-the-app-is-up-909137e8",
+   "t": "Healthcheck fails although the app is up: no probe request reaches the container (2 deployments, staging)",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
    "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
-   "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/replicating-app-postgres-c46b25c6",
-   "t": "SLOW as, unusable!",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/sudden-dns-issue-0f13d660",
-   "t": "Sudden DNS issue on production system",
+   "t": "Docker build failing to clone private Swift package dependency",
    "score": -2,
    "notes": [
     "竞争低",
