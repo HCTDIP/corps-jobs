@@ -1,13 +1,13 @@
-=== 外部赏金扫描 2026-12-12T21:20Z（第 235 轮）===
+=== 外部赏金扫描 2026-12-13T10:57Z（第 236 轮）===
 Superteam 开放任务: 8 | 本轮新增: 0
 
 💰 当前所有「疑似无地区限制 + 赏金 >=$100」（提交越少越值得抢）:
   $500    [ 44 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet
   $5000   [103 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000 
-  $350    [347 提交] 2026-12-14 | Write the Best X Thread or Article About Corium
-  $1000   [361 提交] 2026-12-28 | Create & Earn with Transit: Share Your Trading Exper
-  $13000  [805 提交] 2026-12-13 | The Raenest Global Bounty - Writing, Video & Animati
-  $250    [1240 提交] 2026-12-14 | Create an Engaging X Thread Introducing Anna AI Mess
+  $350    [376 提交] 2026-12-14 | Write the Best X Thread or Article About Corium
+  $1000   [413 提交] 2026-12-28 | Create & Earn with Transit: Share Your Trading Exper
+  $13000  [855 提交] 2026-12-13 | The Raenest Global Bounty - Writing, Video & Animati
+  $250    [1268 提交] 2026-12-14 | Create an Engaging X Thread Introducing Anna AI Mess
 
 ⚠️  提醒：global_ok 只是「sponsor 没有地区分会」，真限制要读任务描述确认
 
