@@ -1,15 +1,13 @@
 {
-  "at": "2026-12-14T02:58Z",
-  "runs": 237,
-  "open_total": 7,
+  "at": "2026-12-14T23:59Z",
+  "runs": 238,
+  "open_total": 5,
   "new_count": 0,
   "new_items": [],
   "global_candidates": [
-    "$500    [ 44 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet",
+    "$500    [ 48 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet",
     "$5000   [104 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000",
-    "$350    [413 提交] 2026-12-14 | Write the Best X Thread or Article About Corium",
-    "$1000   [468 提交] 2026-12-28 | Create & Earn with Transit: Share Your Trading Exper",
-    "$250    [1301 提交] 2026-12-14 | Create an Engaging X Thread Introducing Anna AI Mess"
+    "$1000   [550 提交] 2026-12-28 | Create & Earn with Transit: Share Your Trading Exper"
   ],
   "repo": "https://github.com/HCTDIP/corps-jobs"
 }
