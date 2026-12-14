@@ -1,10 +1,10 @@
 {
- "at": "2026-12-13T13:53:56.178570+00:00",
+ "at": "2026-12-14T05:55:06.032850+00:00",
  "total": 26,
  "hot": [
   {
    "h": "/questions/only-public-url-variables-are-working-n-6d997267",
-   "t": "Only Public URL variables are working, neither internal nor substitution variables are working. $10 0 replies 1y by ralstat",
+   "t": "Only Public URL variables are working, neither internal nor substitution variables are working.",
    "score": 4,
    "notes": [
     "竞争低",
@@ -23,52 +23,28 @@
  ],
  "new": [
   {
-   "h": "/questions/only-public-url-variables-are-working-n-6d997267",
-   "t": "Only Public URL variables are working, neither internal nor substitution variables are working. $10 0 replies 1y by ralstat",
-   "score": 4,
+   "h": "/questions/paperclip-deployment-repeatedly-fails-at-0e8bd096",
+   "t": "Paperclip deployment repeatedly fails at BUILD_IMAGE",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/n8n-issue-google-drive-trigger-stuck-i-468a277f",
+   "t": "[n8n Issue] Google Drive Trigger stuck in infinite loop (Fetch Test Event) after updating to v2.1.4 $10 1 reply 1y by afluisaude",
+   "score": -2,
    "notes": [
     "竞争低",
-    "提问·配置型"
+    "⚠平台基建/已解"
    ]
   },
   {
-   "h": "/questions/the-website-crashes-because-of-login-5b6337dd",
-   "t": "The website crashes because of login",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/singapore-service-traffic-from-aws-ap-s-4a7ed5c1",
-   "t": "Singapore service: traffic from AWS ap-southeast-1 (Vercel sin1) routed via Paris edge cdg1, +250–400 ms",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/local-ai-integration-with-railway-relay-9ac9f2b3",
-   "t": "Local AI integration with Railway relay",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/i-m-facing-an-issue-with-my-fastify-back-a4f2959a",
-   "t": "I’m facing an issue with my Fastify backend deployment. $10 4 replies 1y by nitinramrathod",
-   "score": -1,
-   "notes": [
-    "已4回复"
-   ]
-  },
-  {
-   "h": "/questions/railway-deployed-backend-working-slowly-58969ea9",
-   "t": "deployed backend working slowly in my pro instance $20 11 replies 1y by panchalparth471",
+   "h": "/questions/my-healthcheck-timeout-is-stuck-on-10-se-82f37210",
+   "t": "My healthcheck timeout is stuck on 10 seconds $10 4 replies 1y by danbuhler",
    "score": -5,
    "notes": [
-    "已11回复",
+    "已4回复",
     "⚠平台基建/已解"
    ]
   }
@@ -76,7 +52,7 @@
  "all": [
   {
    "h": "/questions/only-public-url-variables-are-working-n-6d997267",
-   "t": "Only Public URL variables are working, neither internal nor substitution variables are working. $10 0 replies 1y by ralstat",
+   "t": "Only Public URL variables are working, neither internal nor substitution variables are working.",
    "score": 4,
    "notes": [
     "竞争低",
@@ -141,14 +117,6 @@
    ]
   },
   {
-   "h": "/questions/outbound-ip-list-during-build-7506aac2",
-   "t": "Outbound IP List during Build $10 2 replies 1y by jefftier",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/i-haven-t-received-the-code-to-log-into-4f10779e",
    "t": "I haven't received the code to log into Telegram $10 1 reply 1y by mkhitaryanashot23",
    "score": 2,
@@ -159,6 +127,22 @@
   {
    "h": "/questions/recurring-cname-changes-causing-producti-edec23e9",
    "t": "Recurring CNAME Changes Causing Production Downtime $10 1 reply 1y by zabihimohsen",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/paperclip-deployment-repeatedly-fails-at-0e8bd096",
+   "t": "Paperclip deployment repeatedly fails at BUILD_IMAGE",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/outbound-ip-list-during-build-7506aac2",
+   "t": "Outbound IP List during Build",
    "score": 2,
    "notes": [
     "竞争低"
@@ -183,30 +167,6 @@
   {
    "h": "/questions/local-ai-integration-with-railway-relay-9ac9f2b3",
    "t": "Local AI integration with Railway relay",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/selective-connectivity-issue-dns-resolu-3612b603",
-   "t": "Selective Connectivity Issue: DNS Resolution/Routing Failure for specific Static IPs on priori-staging.up.railway.app",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/egress-to-hetzner-as24940-limited-to-ac5dd1e3",
-   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/site-not-reachible-c0ec4ecb",
-   "t": "Site not reachible",
    "score": 2,
    "notes": [
     "竞争低"
@@ -255,6 +215,15 @@
    ]
   },
   {
+   "h": "/questions/n8n-issue-google-drive-trigger-stuck-i-468a277f",
+   "t": "[n8n Issue] Google Drive Trigger stuck in infinite loop (Fetch Test Event) after updating to v2.1.4 $10 1 reply 1y by afluisaude",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
    "h": "/questions/build-failing-because-npm-dependencies-a-4607a810",
    "t": "Build failing because npm dependencies aren't being installed properly",
    "score": -2,
@@ -287,6 +256,15 @@
    "score": -5,
    "notes": [
     "已11回复",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/my-healthcheck-timeout-is-stuck-on-10-se-82f37210",
+   "t": "My healthcheck timeout is stuck on 10 seconds $10 4 replies 1y by danbuhler",
+   "score": -5,
+   "notes": [
+    "已4回复",
     "⚠平台基建/已解"
    ]
   }
