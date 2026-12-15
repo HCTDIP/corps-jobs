@@ -1,10 +1,10 @@
 {
- "at": "2026-12-14T05:55:06.032850+00:00",
+ "at": "2026-12-15T02:44:37.409524+00:00",
  "total": 26,
  "hot": [
   {
-   "h": "/questions/only-public-url-variables-are-working-n-6d997267",
-   "t": "Only Public URL variables are working, neither internal nor substitution variables are working.",
+   "h": "/questions/ssl-certificate-ebcb4eb7",
+   "t": "SSL Certificate $10 2 replies 1y by r614",
    "score": 4,
    "notes": [
     "竞争低",
@@ -12,8 +12,8 @@
    ]
   },
   {
-   "h": "/questions/ssl-certificate-ebcb4eb7",
-   "t": "SSL Certificate",
+   "h": "/questions/only-public-url-variables-are-working-n-6d997267",
+   "t": "Only Public URL variables are working, neither internal nor substitution variables are working.",
    "score": 4,
    "notes": [
     "竞争低",
@@ -23,16 +23,57 @@
  ],
  "new": [
   {
-   "h": "/questions/paperclip-deployment-repeatedly-fails-at-0e8bd096",
-   "t": "Paperclip deployment repeatedly fails at BUILD_IMAGE",
+   "h": "/questions/network-access-issue-on-glo-network-nige-69efdc12",
+   "t": "Network Access Issue on GLO Network Nigeria $10 0 replies 1y by neliuszeus",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/n8n-issue-google-drive-trigger-stuck-i-468a277f",
-   "t": "[n8n Issue] Google Drive Trigger stuck in infinite loop (Fetch Test Event) after updating to v2.1.4 $10 1 reply 1y by afluisaude",
+   "h": "/questions/deployment-fails-at-deploy-creating-c-c7e9197e",
+   "t": "Deployment fails at “Deploy / Creating containers” (Build succeeds, no runtime logs, start command from railway.toml) $10 0 replies 1y by mavseb-bot",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/bucket-can-not-access-issues-is-access-ef964860",
+   "t": "Bucket can not access. issues is access deny. $10 0 replies 1y by qijunf",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/regenerate-password-blocked-pgpassword-919b5488",
+   "t": "Regenerate Password blocked: PGPASSWORD is plain text (postgres-ssl:17)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/telegram-bot-suddenly-stopped-responding-5be760bf",
+   "t": "Telegram bot suddenly stopped responding",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/egress-to-hetzner-as24940-limited-to-ac5dd1e3",
+   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s $40 2 replies 4d by triks",
+   "score": -1,
+   "notes": [
+    "陈旧",
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
+   "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
    "score": -2,
    "notes": [
     "竞争低",
@@ -40,16 +81,34 @@
    ]
   },
   {
-   "h": "/questions/my-healthcheck-timeout-is-stuck-on-10-se-82f37210",
-   "t": "My healthcheck timeout is stuck on 10 seconds $10 4 replies 1y by danbuhler",
-   "score": -5,
+   "h": "/questions/healthcheck-fails-although-the-app-is-up-909137e8",
+   "t": "Healthcheck fails although the app is up: no probe request reaches the container (2 deployments, staging)",
+   "score": -2,
    "notes": [
-    "已4回复",
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/production-healthcheck-failing-with-ser-f3b7be66",
+   "t": "Production healthcheck failing with \"service unavailable\" despite healthy app — same deploy succeeds on dev",
+   "score": -2,
+   "notes": [
+    "竞争低",
     "⚠平台基建/已解"
    ]
   }
  ],
  "all": [
+  {
+   "h": "/questions/ssl-certificate-ebcb4eb7",
+   "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
   {
    "h": "/questions/only-public-url-variables-are-working-n-6d997267",
    "t": "Only Public URL variables are working, neither internal nor substitution variables are working.",
@@ -60,17 +119,16 @@
    ]
   },
   {
-   "h": "/questions/ssl-certificate-ebcb4eb7",
-   "t": "SSL Certificate",
-   "score": 4,
+   "h": "/questions/all-apps-on-500-0c21c018",
+   "t": "All apps on 500 $20 1 reply 1y by bgolconcie",
+   "score": 2,
    "notes": [
-    "竞争低",
-    "提问·配置型"
+    "竞争低"
    ]
   },
   {
-   "h": "/questions/all-apps-on-500-0c21c018",
-   "t": "All apps on 500 $20 1 reply 1y by bgolconcie",
+   "h": "/questions/network-access-issue-on-glo-network-nige-69efdc12",
+   "t": "Network Access Issue on GLO Network Nigeria $10 0 replies 1y by neliuszeus",
    "score": 2,
    "notes": [
     "竞争低"
@@ -117,6 +175,30 @@
    ]
   },
   {
+   "h": "/questions/deployment-fails-at-deploy-creating-c-c7e9197e",
+   "t": "Deployment fails at “Deploy / Creating containers” (Build succeeds, no runtime logs, start command from railway.toml) $10 0 replies 1y by mavseb-bot",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/bucket-can-not-access-issues-is-access-ef964860",
+   "t": "Bucket can not access. issues is access deny. $10 0 replies 1y by qijunf",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/outbound-ip-list-during-build-7506aac2",
+   "t": "Outbound IP List during Build $10 2 replies 1y by jefftier",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/i-haven-t-received-the-code-to-log-into-4f10779e",
    "t": "I haven't received the code to log into Telegram $10 1 reply 1y by mkhitaryanashot23",
    "score": 2,
@@ -125,8 +207,16 @@
    ]
   },
   {
-   "h": "/questions/recurring-cname-changes-causing-producti-edec23e9",
-   "t": "Recurring CNAME Changes Causing Production Downtime $10 1 reply 1y by zabihimohsen",
+   "h": "/questions/regenerate-password-blocked-pgpassword-919b5488",
+   "t": "Regenerate Password blocked: PGPASSWORD is plain text (postgres-ssl:17)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/telegram-bot-suddenly-stopped-responding-5be760bf",
+   "t": "Telegram bot suddenly stopped responding",
    "score": 2,
    "notes": [
     "竞争低"
@@ -141,14 +231,6 @@
    ]
   },
   {
-   "h": "/questions/outbound-ip-list-during-build-7506aac2",
-   "t": "Outbound IP List during Build",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/the-website-crashes-because-of-login-5b6337dd",
    "t": "The website crashes because of login",
    "score": 2,
@@ -157,18 +239,11 @@
    ]
   },
   {
-   "h": "/questions/singapore-service-traffic-from-aws-ap-s-4a7ed5c1",
-   "t": "Singapore service: traffic from AWS ap-southeast-1 (Vercel sin1) routed via Paris edge cdg1, +250–400 ms",
-   "score": 2,
+   "h": "/questions/egress-to-hetzner-as24940-limited-to-ac5dd1e3",
+   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s $40 2 replies 4d by triks",
+   "score": -1,
    "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/local-ai-integration-with-railway-relay-9ac9f2b3",
-   "t": "Local AI integration with Railway relay",
-   "score": 2,
-   "notes": [
+    "陈旧",
     "竞争低"
    ]
   },
@@ -190,22 +265,6 @@
    ]
   },
   {
-   "h": "/questions/i-created-a-bucket-and-connected-to-djan-7d1d58a6",
-   "t": "I created a bucket and connected to django storage to save images f $10 3 replies 1y by irvispano1",
-   "score": -1,
-   "notes": [
-    "已3回复"
-   ]
-  },
-  {
-   "h": "/questions/i-m-facing-an-issue-with-my-fastify-back-a4f2959a",
-   "t": "I’m facing an issue with my Fastify backend deployment. $10 4 replies 1y by nitinramrathod",
-   "score": -1,
-   "notes": [
-    "已4回复"
-   ]
-  },
-  {
    "h": "/questions/subject-build-failing-java-script-heap-81db8363",
    "t": "Subject: Build Failing FIXED!!! $10 0 replies 1y by jeffkompon",
    "score": -2,
@@ -215,8 +274,8 @@
    ]
   },
   {
-   "h": "/questions/n8n-issue-google-drive-trigger-stuck-i-468a277f",
-   "t": "[n8n Issue] Google Drive Trigger stuck in infinite loop (Fetch Test Event) after updating to v2.1.4 $10 1 reply 1y by afluisaude",
+   "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
+   "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
    "score": -2,
    "notes": [
     "竞争低",
@@ -224,8 +283,17 @@
    ]
   },
   {
-   "h": "/questions/build-failing-because-npm-dependencies-a-4607a810",
-   "t": "Build failing because npm dependencies aren't being installed properly",
+   "h": "/questions/healthcheck-fails-although-the-app-is-up-909137e8",
+   "t": "Healthcheck fails although the app is up: no probe request reaches the container (2 deployments, staging)",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/production-healthcheck-failing-with-ser-f3b7be66",
+   "t": "Production healthcheck failing with \"service unavailable\" despite healthy app — same deploy succeeds on dev",
    "score": -2,
    "notes": [
     "竞争低",
@@ -248,24 +316,6 @@
    "notes": [
     "陈旧",
     "已5回复"
-   ]
-  },
-  {
-   "h": "/questions/railway-deployed-backend-working-slowly-58969ea9",
-   "t": "deployed backend working slowly in my pro instance $20 11 replies 1y by panchalparth471",
-   "score": -5,
-   "notes": [
-    "已11回复",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/my-healthcheck-timeout-is-stuck-on-10-se-82f37210",
-   "t": "My healthcheck timeout is stuck on 10 seconds $10 4 replies 1y by danbuhler",
-   "score": -5,
-   "notes": [
-    "已4回复",
-    "⚠平台基建/已解"
    ]
   }
  ]
