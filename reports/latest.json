@@ -1,13 +1,16 @@
 {
-  "at": "2026-12-14T23:59Z",
-  "runs": 238,
-  "open_total": 5,
-  "new_count": 0,
-  "new_items": [],
+  "at": "2026-12-15T19:00Z",
+  "runs": 239,
+  "open_total": 6,
+  "new_count": 1,
+  "new_items": [
+    "$800    [  0 提交] [有地区分会] A Deep Dive into How Non-Web3 Businesses Can Raise Funds"
+  ],
   "global_candidates": [
+    "$800    [  0 提交] [有地区分会] A Deep Dive into How Non-Web3 Businesses Can Raise Funds",
     "$500    [ 48 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet",
-    "$5000   [104 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000",
-    "$1000   [550 提交] 2026-12-28 | Create & Earn with Transit: Share Your Trading Exper"
+    "$5000   [107 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000",
+    "$1000   [625 提交] 2026-12-28 | Create & Earn with Transit: Share Your Trading Exper"
   ],
   "repo": "https://github.com/HCTDIP/corps-jobs"
 }
