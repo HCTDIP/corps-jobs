@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T02:44:37.409524+00:00",
+ "at": "2026-12-15T23:50:24.563244+00:00",
  "total": 26,
  "hot": [
   {
@@ -23,79 +23,11 @@
  ],
  "new": [
   {
-   "h": "/questions/network-access-issue-on-glo-network-nige-69efdc12",
-   "t": "Network Access Issue on GLO Network Nigeria $10 0 replies 1y by neliuszeus",
+   "h": "/questions/can-an-iac-apply-redeploy-a-railway-serv-10559345",
+   "t": "Can an IaC apply redeploy a Railway service last deployed with railway up?",
    "score": 2,
    "notes": [
     "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/deployment-fails-at-deploy-creating-c-c7e9197e",
-   "t": "Deployment fails at “Deploy / Creating containers” (Build succeeds, no runtime logs, start command from railway.toml) $10 0 replies 1y by mavseb-bot",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/bucket-can-not-access-issues-is-access-ef964860",
-   "t": "Bucket can not access. issues is access deny. $10 0 replies 1y by qijunf",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/regenerate-password-blocked-pgpassword-919b5488",
-   "t": "Regenerate Password blocked: PGPASSWORD is plain text (postgres-ssl:17)",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/telegram-bot-suddenly-stopped-responding-5be760bf",
-   "t": "Telegram bot suddenly stopped responding",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/egress-to-hetzner-as24940-limited-to-ac5dd1e3",
-   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s $40 2 replies 4d by triks",
-   "score": -1,
-   "notes": [
-    "陈旧",
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
-   "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/healthcheck-fails-although-the-app-is-up-909137e8",
-   "t": "Healthcheck fails although the app is up: no probe request reaches the container (2 deployments, staging)",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/production-healthcheck-failing-with-ser-f3b7be66",
-   "t": "Production healthcheck failing with \"service unavailable\" despite healthy app — same deploy succeeds on dev",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
    ]
   }
  ],
@@ -207,14 +139,6 @@
    ]
   },
   {
-   "h": "/questions/regenerate-password-blocked-pgpassword-919b5488",
-   "t": "Regenerate Password blocked: PGPASSWORD is plain text (postgres-ssl:17)",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/telegram-bot-suddenly-stopped-responding-5be760bf",
    "t": "Telegram bot suddenly stopped responding",
    "score": 2,
@@ -223,16 +147,24 @@
    ]
   },
   {
-   "h": "/questions/paperclip-deployment-repeatedly-fails-at-0e8bd096",
-   "t": "Paperclip deployment repeatedly fails at BUILD_IMAGE",
+   "h": "/questions/regenerate-password-blocked-pgpassword-919b5488",
+   "t": "Regenerate Password blocked: PGPASSWORD is plain text (postgres-ssl:17)",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/the-website-crashes-because-of-login-5b6337dd",
-   "t": "The website crashes because of login",
+   "h": "/questions/can-an-iac-apply-redeploy-a-railway-serv-10559345",
+   "t": "Can an IaC apply redeploy a Railway service last deployed with railway up?",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/paperclip-deployment-repeatedly-fails-at-0e8bd096",
+   "t": "Paperclip deployment repeatedly fails at BUILD_IMAGE",
    "score": 2,
    "notes": [
     "竞争低"
