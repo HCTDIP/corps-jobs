@@ -1,6 +1,6 @@
 {
- "at": "2026-12-16T11:56:13.873966+00:00",
- "total": 26,
+ "at": "2026-12-16T21:24:33.239341+00:00",
+ "total": 28,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -21,7 +21,24 @@
    ]
   }
  ],
- "new": [],
+ "new": [
+  {
+   "h": "/questions/postgres-proxy-kodama-proxy-rlwy-net-47-37357a25",
+   "t": "Postgres proxy (kodama.proxy.rlwy.net:47506): intermittent SSL handshake failures; one connection hung 7+ hours",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/site-not-reachible-c0ec4ecb",
+   "t": "Site not reachible",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  }
+ ],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -124,6 +141,22 @@
   {
    "h": "/questions/i-haven-t-received-the-code-to-log-into-4f10779e",
    "t": "I haven't received the code to log into Telegram $10 1 reply 1y by mkhitaryanashot23",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/postgres-proxy-kodama-proxy-rlwy-net-47-37357a25",
+   "t": "Postgres proxy (kodama.proxy.rlwy.net:47506): intermittent SSL handshake failures; one connection hung 7+ hours",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/site-not-reachible-c0ec4ecb",
+   "t": "Site not reachible",
    "score": 2,
    "notes": [
     "竞争低"
