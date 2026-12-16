@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T23:50:24.563244+00:00",
+ "at": "2026-12-16T11:56:13.873966+00:00",
  "total": 26,
  "hot": [
   {
@@ -21,16 +21,7 @@
    ]
   }
  ],
- "new": [
-  {
-   "h": "/questions/can-an-iac-apply-redeploy-a-railway-serv-10559345",
-   "t": "Can an IaC apply redeploy a Railway service last deployed with railway up?",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  }
- ],
+ "new": [],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -139,6 +130,14 @@
    ]
   },
   {
+   "h": "/questions/paperclip-deployment-repeatedly-fails-at-0e8bd096",
+   "t": "Paperclip deployment repeatedly fails at BUILD_IMAGE",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/telegram-bot-suddenly-stopped-responding-5be760bf",
    "t": "Telegram bot suddenly stopped responding",
    "score": 2,
@@ -163,16 +162,8 @@
    ]
   },
   {
-   "h": "/questions/paperclip-deployment-repeatedly-fails-at-0e8bd096",
-   "t": "Paperclip deployment repeatedly fails at BUILD_IMAGE",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/egress-to-hetzner-as24940-limited-to-ac5dd1e3",
-   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s $40 2 replies 4d by triks",
+   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s $40 2 replies 5d by triks",
    "score": -1,
    "notes": [
     "陈旧",
