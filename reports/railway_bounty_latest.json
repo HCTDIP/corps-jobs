@@ -1,6 +1,6 @@
 {
- "at": "2026-12-17T18:04:37.966883+00:00",
- "total": 28,
+ "at": "2026-12-17T22:30:03.631338+00:00",
+ "total": 29,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -23,24 +23,8 @@
  ],
  "new": [
   {
-   "h": "/questions/i-haven-t-received-the-code-to-log-into-4f10779e",
-   "t": "I haven't received the code to log into Telegram $10 1 reply 1y by mkhitaryanashot23",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/recurring-cname-changes-causing-producti-edec23e9",
-   "t": "Recurring CNAME Changes Causing Production Downtime $10 1 reply 1y by zabihimohsen",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/deployment-unresponsive-75a4eafe",
-   "t": "Deployment unresponsive",
+   "h": "/questions/i-created-a-bucket-and-connected-to-djan-fe059e04",
+   "t": "I created a bucket and connected to django storage to save images $10 1 reply 1y by irvispano1",
    "score": 2,
    "notes": [
     "竞争低"
@@ -155,6 +139,22 @@
    ]
   },
   {
+   "h": "/questions/i-created-a-bucket-and-connected-to-djan-fe059e04",
+   "t": "I created a bucket and connected to django storage to save images $10 1 reply 1y by irvispano1",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/egress-to-hetzner-as24940-limited-to-ac5dd1e3",
+   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/deployment-unresponsive-75a4eafe",
    "t": "Deployment unresponsive",
    "score": 2,
@@ -215,15 +215,6 @@
    "t": "Telegram bot suddenly stopped responding",
    "score": 2,
    "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/egress-to-hetzner-as24940-limited-to-ac5dd1e3",
-   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s $40 2 replies 6d by triks",
-   "score": -1,
-   "notes": [
-    "陈旧",
     "竞争低"
    ]
   },
