@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T13:23:49.228969+00:00",
+ "at": "2026-12-18T20:05:34.845046+00:00",
  "total": 28,
  "hot": [
   {
@@ -21,7 +21,16 @@
    ]
   }
  ],
- "new": [],
+ "new": [
+  {
+   "h": "/questions/502-errors-starting-today-20b7427c",
+   "t": "Railway is throwing 502 Errors",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  }
+ ],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -146,6 +155,14 @@
    ]
   },
   {
+   "h": "/questions/502-errors-starting-today-20b7427c",
+   "t": "Railway is throwing 502 Errors",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/postgres-proxy-kodama-proxy-rlwy-net-47-37357a25",
    "t": "Postgres proxy (kodama.proxy.rlwy.net:47506): intermittent SSL handshake failures; one connection hung 7+ hours",
    "score": 2,
@@ -188,14 +205,6 @@
   {
    "h": "/questions/help-6eb5ec75",
    "t": "help",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/site-not-reachible-c0ec4ecb",
-   "t": "Site not reachible",
    "score": 2,
    "notes": [
     "竞争低"
