@@ -1,7 +1,15 @@
 {
- "at": "2026-12-18T00:34:02.712080Z",
+ "at": "2026-12-18T09:34:24.208382Z",
  "count": 3,
- "new": [],
+ "new": [
+  {
+   "src": "immunefi",
+   "status": "live",
+   "programs": 149,
+   "top": [],
+   "url": "https://immunefi.com/bug-bounty/?filter=KYC+"
+  }
+ ],
  "all": [
   {
    "src": "sherlock",
@@ -17,7 +25,7 @@
   {
    "src": "immunefi",
    "status": "live",
-   "programs": 150,
+   "programs": 149,
    "top": [],
    "url": "https://immunefi.com/bug-bounty/?filter=KYC+"
   }
