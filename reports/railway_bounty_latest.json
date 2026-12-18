@@ -1,6 +1,6 @@
 {
- "at": "2026-12-17T22:30:03.631338+00:00",
- "total": 29,
+ "at": "2026-12-18T05:55:47.839932+00:00",
+ "total": 28,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -23,11 +23,12 @@
  ],
  "new": [
   {
-   "h": "/questions/i-created-a-bucket-and-connected-to-djan-fe059e04",
-   "t": "I created a bucket and connected to django storage to save images $10 1 reply 1y by irvispano1",
-   "score": 2,
+   "h": "/questions/healthcheck-fails-although-the-app-is-up-909137e8",
+   "t": "Healthcheck fails although the app is up: no probe request reaches the container (2 deployments, staging)",
+   "score": -2,
    "notes": [
-    "竞争低"
+    "竞争低",
+    "⚠平台基建/已解"
    ]
   }
  ],
@@ -147,8 +148,8 @@
    ]
   },
   {
-   "h": "/questions/egress-to-hetzner-as24940-limited-to-ac5dd1e3",
-   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s",
+   "h": "/questions/postgres-proxy-kodama-proxy-rlwy-net-47-37357a25",
+   "t": "Postgres proxy (kodama.proxy.rlwy.net:47506): intermittent SSL handshake failures; one connection hung 7+ hours",
    "score": 2,
    "notes": [
     "竞争低"
@@ -163,16 +164,16 @@
    ]
   },
   {
-   "h": "/questions/outbound-ip-list-during-build-7506aac2",
-   "t": "Outbound IP List during Build",
+   "h": "/questions/egress-to-hetzner-as24940-limited-to-ac5dd1e3",
+   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/postgres-proxy-kodama-proxy-rlwy-net-47-37357a25",
-   "t": "Postgres proxy (kodama.proxy.rlwy.net:47506): intermittent SSL handshake failures; one connection hung 7+ hours",
+   "h": "/questions/outbound-ip-list-during-build-7506aac2",
+   "t": "Outbound IP List during Build",
    "score": 2,
    "notes": [
     "竞争低"
@@ -197,22 +198,6 @@
   {
    "h": "/questions/site-not-reachible-c0ec4ecb",
    "t": "Site not reachible",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/paperclip-deployment-repeatedly-fails-at-0e8bd096",
-   "t": "Paperclip deployment repeatedly fails at BUILD_IMAGE",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/telegram-bot-suddenly-stopped-responding-5be760bf",
-   "t": "Telegram bot suddenly stopped responding",
    "score": 2,
    "notes": [
     "竞争低"
@@ -247,6 +232,15 @@
   {
    "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
    "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/healthcheck-fails-although-the-app-is-up-909137e8",
+   "t": "Healthcheck fails although the app is up: no probe request reaches the container (2 deployments, staging)",
    "score": -2,
    "notes": [
     "竞争低",
