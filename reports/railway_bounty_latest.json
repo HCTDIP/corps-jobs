@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T05:55:47.839932+00:00",
+ "at": "2026-12-18T13:23:49.228969+00:00",
  "total": 28,
  "hot": [
   {
@@ -21,17 +21,7 @@
    ]
   }
  ],
- "new": [
-  {
-   "h": "/questions/healthcheck-fails-although-the-app-is-up-909137e8",
-   "t": "Healthcheck fails although the app is up: no probe request reaches the container (2 deployments, staging)",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  }
- ],
+ "new": [],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -49,6 +39,14 @@
    "notes": [
     "竞争低",
     "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/deploying-37signals-writebook-as-a-comp-762bb8bb",
+   "t": "deploying 37signals' Writebook as a complete beginner $20 1 reply 1y by fherceg",
+   "score": 2,
+   "notes": [
+    "竞争低"
    ]
   },
   {
@@ -200,15 +198,6 @@
    "t": "Site not reachible",
    "score": 2,
    "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/deploying-37signals-writebook-as-a-comp-762bb8bb",
-   "t": "deploying 37signals' Writebook as a complete beginner $20 1 reply 10m by fherceg",
-   "score": -1,
-   "notes": [
-    "陈旧",
     "竞争低"
    ]
   },
