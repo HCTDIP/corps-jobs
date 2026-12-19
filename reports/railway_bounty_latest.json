@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T20:05:34.845046+00:00",
+ "at": "2026-12-19T00:54:07.414238+00:00",
  "total": 28,
  "hot": [
   {
@@ -21,16 +21,7 @@
    ]
   }
  ],
- "new": [
-  {
-   "h": "/questions/502-errors-starting-today-20b7427c",
-   "t": "Railway is throwing 502 Errors",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  }
- ],
+ "new": [],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
