@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T00:54:07.414238+00:00",
+ "at": "2026-12-19T09:39:28.468729+00:00",
  "total": 28,
  "hot": [
   {
@@ -146,6 +146,14 @@
    ]
   },
   {
+   "h": "/questions/deployment-unresponsive-75a4eafe",
+   "t": "Deployment unresponsive",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/502-errors-starting-today-20b7427c",
    "t": "Railway is throwing 502 Errors",
    "score": 2,
@@ -156,14 +164,6 @@
   {
    "h": "/questions/postgres-proxy-kodama-proxy-rlwy-net-47-37357a25",
    "t": "Postgres proxy (kodama.proxy.rlwy.net:47506): intermittent SSL handshake failures; one connection hung 7+ hours",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/deployment-unresponsive-75a4eafe",
-   "t": "Deployment unresponsive",
    "score": 2,
    "notes": [
     "竞争低"
@@ -199,6 +199,14 @@
    "score": 2,
    "notes": [
     "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/all-requests-to-python-service-502-with-3f1570ef",
+   "t": "All requests to python service 502 with no logs available $30 5 replies 1y by Anonymous",
+   "score": -1,
+   "notes": [
+    "已5回复"
    ]
   },
   {
@@ -243,15 +251,6 @@
    "notes": [
     "陈旧",
     "已3回复"
-   ]
-  },
-  {
-   "h": "/questions/all-requests-to-python-service-502-with-3f1570ef",
-   "t": "All requests to python service 502 with no logs available $30 5 replies 10m by Anonymous",
-   "score": -4,
-   "notes": [
-    "陈旧",
-    "已5回复"
    ]
   }
  ]
