@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T05:39:54.138643+00:00",
+ "at": "2026-12-20T12:53:01.895256+00:00",
  "total": 28,
  "hot": [
   {
@@ -21,24 +21,7 @@
    ]
   }
  ],
- "new": [
-  {
-   "h": "/questions/every-build-fails-at-build-image-with-dbabf205",
-   "t": "Every build fails at \"Build image\" with no build logs since 2026-12-20 00:44 UTC",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/googlebot-requests-fail-before-they-reac-2adb6e4b",
-   "t": "Googlebot requests fail before they reach the HTTP logs (EU West service, custom domain)",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  }
- ],
+ "new": [],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
