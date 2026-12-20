@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T00:01:41.800484+00:00",
+ "at": "2026-12-20T05:39:54.138643+00:00",
  "total": 28,
  "hot": [
   {
@@ -21,7 +21,24 @@
    ]
   }
  ],
- "new": [],
+ "new": [
+  {
+   "h": "/questions/every-build-fails-at-build-image-with-dbabf205",
+   "t": "Every build fails at \"Build image\" with no build logs since 2026-12-20 00:44 UTC",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/googlebot-requests-fail-before-they-reac-2adb6e4b",
+   "t": "Googlebot requests fail before they reach the HTTP logs (EU West service, custom domain)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  }
+ ],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -146,6 +163,22 @@
    ]
   },
   {
+   "h": "/questions/every-build-fails-at-build-image-with-dbabf205",
+   "t": "Every build fails at \"Build image\" with no build logs since 2026-12-20 00:44 UTC",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/googlebot-requests-fail-before-they-reac-2adb6e4b",
+   "t": "Googlebot requests fail before they reach the HTTP logs (EU West service, custom domain)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/deployment-unresponsive-75a4eafe",
    "t": "Deployment unresponsive",
    "score": 2,
@@ -186,19 +219,11 @@
    ]
   },
   {
-   "h": "/questions/can-an-iac-apply-redeploy-a-railway-serv-10559345",
-   "t": "Can an IaC apply redeploy a Railway service last deployed with railway up?",
-   "score": 2,
+   "h": "/questions/this-deployment-is-temporarily-paused-b-ca412865",
+   "t": "This deployment is temporarily paused bom1::9bkln-1770210017515-a5451162c08f $10 3 replies 1y by nirala96",
+   "score": -1,
    "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/help-6eb5ec75",
-   "t": "help",
-   "score": 2,
-   "notes": [
-    "竞争低"
+    "已3回复"
    ]
   },
   {
@@ -242,15 +267,6 @@
    "notes": [
     "竞争低",
     "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/this-deployment-is-temporarily-paused-b-ca412865",
-   "t": "This deployment is temporarily paused bom1::9bkln-1770210017515-a5451162c08f $10 3 replies 10m by nirala96",
-   "score": -4,
-   "notes": [
-    "陈旧",
-    "已3回复"
    ]
   }
  ]
