@@ -1,10 +1,19 @@
 {
- "at": "2026-12-20T12:53:01.895256+00:00",
+ "at": "2026-12-20T19:35:46.462338+00:00",
  "total": 28,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
    "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/my-node-js-app-crashes-with-set-session-a6f99516",
+   "t": "My Node.js app crashes with Set SESSION_SECRET in your environment before starting the app.",
    "score": 4,
    "notes": [
     "竞争低",
@@ -21,11 +30,38 @@
    ]
   }
  ],
- "new": [],
+ "new": [
+  {
+   "h": "/questions/my-node-js-app-crashes-with-set-session-a6f99516",
+   "t": "My Node.js app crashes with Set SESSION_SECRET in your environment before starting the app.",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/eu-west-misshomework-deployments-fail-b-83e7779e",
+   "t": "EU West: misshomework deployments fail before container start after image publish",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  }
+ ],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
    "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/my-node-js-app-crashes-with-set-session-a6f99516",
+   "t": "My Node.js app crashes with Set SESSION_SECRET in your environment before starting the app.",
    "score": 4,
    "notes": [
     "竞争低",
@@ -146,6 +182,14 @@
    ]
   },
   {
+   "h": "/questions/eu-west-misshomework-deployments-fail-b-83e7779e",
+   "t": "EU West: misshomework deployments fail before container start after image publish",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/every-build-fails-at-build-image-with-dbabf205",
    "t": "Every build fails at \"Build image\" with no build logs since 2026-12-20 00:44 UTC",
    "score": 2,
@@ -180,22 +224,6 @@
   {
    "h": "/questions/postgres-proxy-kodama-proxy-rlwy-net-47-37357a25",
    "t": "Postgres proxy (kodama.proxy.rlwy.net:47506): intermittent SSL handshake failures; one connection hung 7+ hours",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/egress-to-hetzner-as24940-limited-to-ac5dd1e3",
-   "t": "Egress to Hetzner (AS24940) limited to ~40 KB/s while other destinations reach 50+ MB/s",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/outbound-ip-list-during-build-7506aac2",
-   "t": "Outbound IP List during Build",
    "score": 2,
    "notes": [
     "竞争低"
