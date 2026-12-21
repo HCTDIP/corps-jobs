@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T06:26:07.560997+00:00",
+ "at": "2026-12-21T16:15:24.538931+00:00",
  "total": 28,
  "hot": [
   {
@@ -30,7 +30,33 @@
    ]
   }
  ],
- "new": [],
+ "new": [
+  {
+   "h": "/questions/production-domain-returns-404-applicat-0d2c3b09",
+   "t": "Production domain returns 404 – Application not found",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/unable-to-connect-to-github-repo-after-m-25f33970",
+   "t": "Unable to connect to Github Repo after moving to an Organization",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/hi-reiner-how-are-you-ad03a71e",
+   "t": "Hi Reiner, how are you? $20 0 replies 8m by yshapira9-stack",
+   "score": -1,
+   "notes": [
+    "陈旧",
+    "竞争低"
+   ]
+  }
+ ],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -156,8 +182,16 @@
    ]
   },
   {
-   "h": "/questions/i-created-a-bucket-and-connected-to-djan-fe059e04",
-   "t": "I created a bucket and connected to django storage to save images $10 1 reply 1y by irvispano1",
+   "h": "/questions/production-domain-returns-404-applicat-0d2c3b09",
+   "t": "Production domain returns 404 – Application not found",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/unable-to-connect-to-github-repo-after-m-25f33970",
+   "t": "Unable to connect to Github Repo after moving to an Organization",
    "score": 2,
    "notes": [
     "竞争低"
@@ -204,10 +238,11 @@
    ]
   },
   {
-   "h": "/questions/postgres-proxy-kodama-proxy-rlwy-net-47-37357a25",
-   "t": "Postgres proxy (kodama.proxy.rlwy.net:47506): intermittent SSL handshake failures; one connection hung 7+ hours",
-   "score": 2,
+   "h": "/questions/hi-reiner-how-are-you-ad03a71e",
+   "t": "Hi Reiner, how are you? $20 0 replies 8m by yshapira9-stack",
+   "score": -1,
    "notes": [
+    "陈旧",
     "竞争低"
    ]
   },
@@ -247,15 +282,6 @@
   {
    "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
    "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/healthcheck-fails-although-the-app-is-up-909137e8",
-   "t": "Healthcheck fails although the app is up: no probe request reaches the container (2 deployments, staging)",
    "score": -2,
    "notes": [
     "竞争低",
