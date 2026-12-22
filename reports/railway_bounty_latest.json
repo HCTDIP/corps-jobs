@@ -1,6 +1,6 @@
 {
- "at": "2026-12-22T10:48:43.329161+00:00",
- "total": 29,
+ "at": "2026-12-22T19:38:54.864810+00:00",
+ "total": 28,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -28,18 +28,44 @@
     "竞争低",
     "提问·配置型"
    ]
+  }
+ ],
+ "new": [
+  {
+   "h": "/questions/i-created-a-bucket-and-connected-to-djan-7d1d58a6",
+   "t": "I created a bucket and connected to django storage to save images f $10 3 replies 1y by irvispano1",
+   "score": -1,
+   "notes": [
+    "已3回复"
+   ]
   },
   {
-   "h": "/questions/railway-api-warning-count-remains-after-9b6b6320",
-   "t": "Railway API warning count remains after dashboard badge clears",
-   "score": 4,
+   "h": "/questions/i-m-facing-an-issue-with-my-fastify-back-a4f2959a",
+   "t": "I’m facing an issue with my Fastify backend deployment. $10 4 replies 1y by nitinramrathod",
+   "score": -1,
+   "notes": [
+    "已4回复"
+   ]
+  },
+  {
+   "h": "/questions/critical-bun-backend-on-railway-memor-9471c2fc",
+   "t": "Critical: Bun backend on Railway — memory growth, frequent request hangs/timeouts, slow/stuck deploys",
+   "score": -2,
    "notes": [
     "竞争低",
-    "提问·配置型"
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/railway-deployed-backend-working-slowly-58969ea9",
+   "t": "deployed backend working slowly in my pro instance $20 11 replies 1y by panchalparth471",
+   "score": -5,
+   "notes": [
+    "已11回复",
+    "⚠平台基建/已解"
    ]
   }
  ],
- "new": [],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -62,15 +88,6 @@
   {
    "h": "/questions/save-service-configuration-without-deplo-12a78bc3",
    "t": "Save service configuration without deployment using skipDeploys API",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/railway-api-warning-count-remains-after-9b6b6320",
-   "t": "Railway API warning count remains after dashboard badge clears",
    "score": 4,
    "notes": [
     "竞争低",
@@ -102,32 +119,8 @@
    ]
   },
   {
-   "h": "/questions/manually-control-pr-preview-builds-from-1d720b9c",
-   "t": "Manually control PR preview builds from GHA $20 1 reply 1y by thazhemadam",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/need-to-migrate-saas-application-to-rail-ae142a02",
-   "t": "Need to migrate Saas Application to railway $10 1 reply 1y by Anonymous",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/why-are-all-my-workflows-gone-i-can-t-a-e5810240",
    "t": "Why are all my workflows gone? I can’t access any of them, and I can’t use the system instantly for my work at all. $10 1 reply 1y by shanyanat",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/trying-to-upload-my-app-not-sure-how-on-b8779821",
-   "t": "Trying to upload my app not sure how on my galaxy A7 lite $10 1 reply 1y by boswellmike68-bot",
    "score": 2,
    "notes": [
     "竞争低"
@@ -144,14 +137,6 @@
   {
    "h": "/questions/deployment-fails-at-deploy-creating-c-c7e9197e",
    "t": "Deployment fails at “Deploy / Creating containers” (Build succeeds, no runtime logs, start command from railway.toml) $10 0 replies 1y by mavseb-bot",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/bucket-can-not-access-issues-is-access-ef964860",
-   "t": "Bucket can not access. issues is access deny. $10 0 replies 1y by qijunf",
    "score": 2,
    "notes": [
     "竞争低"
@@ -190,8 +175,32 @@
    ]
   },
   {
-   "h": "/questions/production-domain-returns-404-applicat-0d2c3b09",
-   "t": "Production domain returns 404 – Application not found",
+   "h": "/questions/trying-to-upload-my-app-not-sure-how-on-b8779821",
+   "t": "Trying to upload my app not sure how on my galaxy A7 lite",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/need-to-migrate-saas-application-to-rail-ae142a02",
+   "t": "Need to migrate Saas Application to railway",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/manually-control-pr-preview-builds-from-1d720b9c",
+   "t": "Manually control PR preview builds from GHA",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/bucket-can-not-access-issues-is-access-ef964860",
+   "t": "Bucket can not access. issues is access deny.",
    "score": 2,
    "notes": [
     "竞争低"
@@ -206,32 +215,8 @@
    ]
   },
   {
-   "h": "/questions/eu-west-misshomework-deployments-fail-b-83e7779e",
-   "t": "EU West: misshomework deployments fail before container start after image publish",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/every-build-fails-at-build-image-with-dbabf205",
-   "t": "Every build fails at \"Build image\" with no build logs since 2026-12-20 00:44 UTC",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/googlebot-requests-fail-before-they-reac-2adb6e4b",
-   "t": "Googlebot requests fail before they reach the HTTP logs (EU West service, custom domain)",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/deployment-unresponsive-75a4eafe",
-   "t": "Deployment unresponsive",
+   "h": "/questions/production-domain-returns-404-applicat-0d2c3b09",
+   "t": "Production domain returns 404 – Application not found",
    "score": 2,
    "notes": [
     "竞争低"
@@ -262,6 +247,22 @@
    ]
   },
   {
+   "h": "/questions/i-created-a-bucket-and-connected-to-djan-7d1d58a6",
+   "t": "I created a bucket and connected to django storage to save images f $10 3 replies 1y by irvispano1",
+   "score": -1,
+   "notes": [
+    "已3回复"
+   ]
+  },
+  {
+   "h": "/questions/i-m-facing-an-issue-with-my-fastify-back-a4f2959a",
+   "t": "I’m facing an issue with my Fastify backend deployment. $10 4 replies 1y by nitinramrathod",
+   "score": -1,
+   "notes": [
+    "已4回复"
+   ]
+  },
+  {
    "h": "/questions/subject-build-failing-java-script-heap-81db8363",
    "t": "Subject: Build Failing FIXED!!! $10 0 replies 1y by jeffkompon",
    "score": -2,
@@ -276,6 +277,24 @@
    "score": -2,
    "notes": [
     "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/critical-bun-backend-on-railway-memor-9471c2fc",
+   "t": "Critical: Bun backend on Railway — memory growth, frequent request hangs/timeouts, slow/stuck deploys",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/railway-deployed-backend-working-slowly-58969ea9",
+   "t": "deployed backend working slowly in my pro instance $20 11 replies 1y by panchalparth471",
+   "score": -5,
+   "notes": [
+    "已11回复",
     "⚠平台基建/已解"
    ]
   }
