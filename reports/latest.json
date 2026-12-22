@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-22T13:14Z",
-  "runs": 261,
-  "open_total": 8,
+  "at": "2026-12-22T22:39Z",
+  "runs": 262,
+  "open_total": 7,
   "new_count": 0,
   "new_items": [],
   "global_candidates": [
     "$300    [  2 提交] 2026-12-27 | Write a Twitter thread on MeteoraMY LP Strategy",
-    "$500    [ 53 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet",
+    "$500    [ 54 提交] 2026-12-24 | Build an Autonomous Capital Agent on Solana & Compet",
     "$5000   [116 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000",
-    "$1000   [375 提交] 2027-01-04 | TokenPocket Holiday Creator Challenge 🎁",
-    "$1000   [1110 提交] 2026-12-28 | Create & Earn with Transit: Share Your Trading Exper"
+    "$1000   [412 提交] 2027-01-04 | TokenPocket Holiday Creator Challenge 🎁",
+    "$1000   [1138 提交] 2026-12-28 | Create & Earn with Transit: Share Your Trading Exper"
   ],
   "repo": "https://github.com/HCTDIP/corps-jobs"
 }
