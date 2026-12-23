@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T19:38:54.864810+00:00",
+ "at": "2026-12-23T01:45:40.755635+00:00",
  "total": 28,
  "hot": [
   {
@@ -32,37 +32,11 @@
  ],
  "new": [
   {
-   "h": "/questions/i-created-a-bucket-and-connected-to-djan-7d1d58a6",
-   "t": "I created a bucket and connected to django storage to save images f $10 3 replies 1y by irvispano1",
-   "score": -1,
+   "h": "/questions/googlebot-requests-fail-before-they-reac-2adb6e4b",
+   "t": "Googlebot requests fail before they reach the HTTP logs (EU West service, custom domain)",
+   "score": 2,
    "notes": [
-    "已3回复"
-   ]
-  },
-  {
-   "h": "/questions/i-m-facing-an-issue-with-my-fastify-back-a4f2959a",
-   "t": "I’m facing an issue with my Fastify backend deployment. $10 4 replies 1y by nitinramrathod",
-   "score": -1,
-   "notes": [
-    "已4回复"
-   ]
-  },
-  {
-   "h": "/questions/critical-bun-backend-on-railway-memor-9471c2fc",
-   "t": "Critical: Bun backend on Railway — memory growth, frequent request hangs/timeouts, slow/stuck deploys",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/railway-deployed-backend-working-slowly-58969ea9",
-   "t": "deployed backend working slowly in my pro instance $20 11 replies 1y by panchalparth471",
-   "score": -5,
-   "notes": [
-    "已11回复",
-    "⚠平台基建/已解"
+    "竞争低"
    ]
   }
  ],
@@ -167,6 +141,14 @@
    ]
   },
   {
+   "h": "/questions/googlebot-requests-fail-before-they-reac-2adb6e4b",
+   "t": "Googlebot requests fail before they reach the HTTP logs (EU West service, custom domain)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/hi-reiner-how-are-you-ad03a71e",
    "t": "Hi Reiner, how are you?",
    "score": 2,
@@ -209,14 +191,6 @@
   {
    "h": "/questions/unable-to-connect-to-github-repo-after-m-25f33970",
    "t": "Unable to connect to Github Repo after moving to an Organization",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/production-domain-returns-404-applicat-0d2c3b09",
-   "t": "Production domain returns 404 – Application not found",
    "score": 2,
    "notes": [
     "竞争低"
