@@ -1,10 +1,19 @@
 {
- "at": "2026-12-23T01:45:40.755635+00:00",
+ "at": "2026-12-23T10:55:31.920785+00:00",
  "total": 28,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
    "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
+   "t": "Supported maintenance workflow for an existing Strapi service",
    "score": 4,
    "notes": [
     "竞争低",
@@ -19,24 +28,49 @@
     "竞争低",
     "提问·配置型"
    ]
-  },
+  }
+ ],
+ "new": [
   {
-   "h": "/questions/save-service-configuration-without-deplo-12a78bc3",
-   "t": "Save service configuration without deployment using skipDeploys API",
+   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
+   "t": "Supported maintenance workflow for an existing Strapi service",
    "score": 4,
    "notes": [
     "竞争低",
     "提问·配置型"
    ]
-  }
- ],
- "new": [
+  },
   {
-   "h": "/questions/googlebot-requests-fail-before-they-reac-2adb6e4b",
-   "t": "Googlebot requests fail before they reach the HTTP logs (EU West service, custom domain)",
+   "h": "/questions/production-domain-returns-404-applicat-0d2c3b09",
+   "t": "Production domain returns 404 – Application not found",
    "score": 2,
    "notes": [
     "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/every-build-fails-at-build-image-with-dbabf205",
+   "t": "Every build fails at \"Build image\" with no build logs since 2026-12-20 00:44 UTC",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/sandboxed-chromium-stopped-launching-on-9a9cce88",
+   "t": "Sandboxed Chromium stopped launching on an existing Railway service (namespace EPERM)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/my-healthcheck-timeout-is-stuck-on-10-se-82f37210",
+   "t": "My healthcheck timeout is stuck on 10 seconds $10 4 replies 1y by danbuhler",
+   "score": -5,
+   "notes": [
+    "已4回复",
+    "⚠平台基建/已解"
    ]
   }
  ],
@@ -51,8 +85,8 @@
    ]
   },
   {
-   "h": "/questions/my-node-js-app-crashes-with-set-session-a6f99516",
-   "t": "My Node.js app crashes with Set SESSION_SECRET in your environment before starting the app.",
+   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
+   "t": "Supported maintenance workflow for an existing Strapi service",
    "score": 4,
    "notes": [
     "竞争低",
@@ -60,8 +94,8 @@
    ]
   },
   {
-   "h": "/questions/save-service-configuration-without-deplo-12a78bc3",
-   "t": "Save service configuration without deployment using skipDeploys API",
+   "h": "/questions/my-node-js-app-crashes-with-set-session-a6f99516",
+   "t": "My Node.js app crashes with Set SESSION_SECRET in your environment before starting the app.",
    "score": 4,
    "notes": [
     "竞争低",
@@ -79,14 +113,6 @@
   {
    "h": "/questions/all-apps-on-500-0c21c018",
    "t": "All apps on 500 $20 1 reply 1y by bgolconcie",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/network-access-issue-on-glo-network-nige-69efdc12",
-   "t": "Network Access Issue on GLO Network Nigeria $10 0 replies 1y by neliuszeus",
    "score": 2,
    "notes": [
     "竞争低"
@@ -141,8 +167,40 @@
    ]
   },
   {
+   "h": "/questions/production-domain-returns-404-applicat-0d2c3b09",
+   "t": "Production domain returns 404 – Application not found",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/every-build-fails-at-build-image-with-dbabf205",
+   "t": "Every build fails at \"Build image\" with no build logs since 2026-12-20 00:44 UTC",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/sandboxed-chromium-stopped-launching-on-9a9cce88",
+   "t": "Sandboxed Chromium stopped launching on an existing Railway service (namespace EPERM)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/googlebot-requests-fail-before-they-reac-2adb6e4b",
    "t": "Googlebot requests fail before they reach the HTTP logs (EU West service, custom domain)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/network-access-issue-on-glo-network-nige-69efdc12",
+   "t": "Network Access Issue on GLO Network Nigeria",
    "score": 2,
    "notes": [
     "竞争低"
@@ -167,30 +225,6 @@
   {
    "h": "/questions/need-to-migrate-saas-application-to-rail-ae142a02",
    "t": "Need to migrate Saas Application to railway",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/manually-control-pr-preview-builds-from-1d720b9c",
-   "t": "Manually control PR preview builds from GHA",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/bucket-can-not-access-issues-is-access-ef964860",
-   "t": "Bucket can not access. issues is access deny.",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/unable-to-connect-to-github-repo-after-m-25f33970",
-   "t": "Unable to connect to Github Repo after moving to an Organization",
    "score": 2,
    "notes": [
     "竞争低"
@@ -255,20 +289,20 @@
    ]
   },
   {
-   "h": "/questions/critical-bun-backend-on-railway-memor-9471c2fc",
-   "t": "Critical: Bun backend on Railway — memory growth, frequent request hangs/timeouts, slow/stuck deploys",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
    "h": "/questions/railway-deployed-backend-working-slowly-58969ea9",
    "t": "deployed backend working slowly in my pro instance $20 11 replies 1y by panchalparth471",
    "score": -5,
    "notes": [
     "已11回复",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/my-healthcheck-timeout-is-stuck-on-10-se-82f37210",
+   "t": "My healthcheck timeout is stuck on 10 seconds $10 4 replies 1y by danbuhler",
+   "score": -5,
+   "notes": [
+    "已4回复",
     "⚠平台基建/已解"
    ]
   }
