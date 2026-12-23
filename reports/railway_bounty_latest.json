@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T10:55:31.920785+00:00",
+ "at": "2026-12-23T19:19:29.367772+00:00",
  "total": 28,
  "hot": [
   {
@@ -30,50 +30,7 @@
    ]
   }
  ],
- "new": [
-  {
-   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
-   "t": "Supported maintenance workflow for an existing Strapi service",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/production-domain-returns-404-applicat-0d2c3b09",
-   "t": "Production domain returns 404 – Application not found",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/every-build-fails-at-build-image-with-dbabf205",
-   "t": "Every build fails at \"Build image\" with no build logs since 2026-12-20 00:44 UTC",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/sandboxed-chromium-stopped-launching-on-9a9cce88",
-   "t": "Sandboxed Chromium stopped launching on an existing Railway service (namespace EPERM)",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/my-healthcheck-timeout-is-stuck-on-10-se-82f37210",
-   "t": "My healthcheck timeout is stuck on 10 seconds $10 4 replies 1y by danbuhler",
-   "score": -5,
-   "notes": [
-    "已4回复",
-    "⚠平台基建/已解"
-   ]
-  }
- ],
+ "new": [],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
