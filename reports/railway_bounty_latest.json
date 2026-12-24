@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T01:55:42.014829+00:00",
+ "at": "2026-12-24T10:56:25.199160+00:00",
  "total": 28,
  "hot": [
   {
@@ -124,6 +124,14 @@
    ]
   },
   {
+   "h": "/questions/googlebot-requests-fail-before-they-reac-2adb6e4b",
+   "t": "Googlebot requests fail before they reach the HTTP logs (EU West service, custom domain)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/sandboxed-chromium-stopped-launching-on-9a9cce88",
    "t": "Sandboxed Chromium stopped launching on an existing Railway service (namespace EPERM)",
    "score": 2,
@@ -142,14 +150,6 @@
   {
    "h": "/questions/every-build-fails-at-build-image-with-dbabf205",
    "t": "Every build fails at \"Build image\" with no build logs since 2026-12-20 00:44 UTC",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/googlebot-requests-fail-before-they-reac-2adb6e4b",
-   "t": "Googlebot requests fail before they reach the HTTP logs (EU West service, custom domain)",
    "score": 2,
    "notes": [
     "竞争低"
