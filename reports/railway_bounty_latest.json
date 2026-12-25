@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T01:50:27.282785+00:00",
+ "at": "2026-12-25T11:06:21.350786+00:00",
  "total": 28,
  "hot": [
   {
@@ -30,17 +30,7 @@
    ]
   }
  ],
- "new": [
-  {
-   "h": "/questions/n8n-issue-google-drive-trigger-stuck-i-468a277f",
-   "t": "[n8n Issue] Google Drive Trigger stuck in infinite loop (Fetch Test Event) after updating to v2.1.4 $10 1 reply 1y by afluisaude",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  }
- ],
+ "new": [],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
