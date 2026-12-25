@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T19:15:24.186495+00:00",
+ "at": "2026-12-25T01:50:27.282785+00:00",
  "total": 28,
  "hot": [
   {
@@ -30,7 +30,17 @@
    ]
   }
  ],
- "new": [],
+ "new": [
+  {
+   "h": "/questions/n8n-issue-google-drive-trigger-stuck-i-468a277f",
+   "t": "[n8n Issue] Google Drive Trigger stuck in infinite loop (Fetch Test Event) after updating to v2.1.4 $10 1 reply 1y by afluisaude",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  }
+ ],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -124,6 +134,14 @@
    ]
   },
   {
+   "h": "/questions/production-domain-returns-404-applicat-0d2c3b09",
+   "t": "Production domain returns 404 – Application not found",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/every-build-fails-at-build-image-with-dbabf205",
    "t": "Every build fails at \"Build image\" with no build logs since 2026-12-20 00:44 UTC",
    "score": 2,
@@ -148,14 +166,6 @@
    ]
   },
   {
-   "h": "/questions/production-domain-returns-404-applicat-0d2c3b09",
-   "t": "Production domain returns 404 – Application not found",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/network-access-issue-on-glo-network-nige-69efdc12",
    "t": "Network Access Issue on GLO Network Nigeria",
    "score": 2,
@@ -174,14 +184,6 @@
   {
    "h": "/questions/trying-to-upload-my-app-not-sure-how-on-b8779821",
    "t": "Trying to upload my app not sure how on my galaxy A7 lite",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/need-to-migrate-saas-application-to-rail-ae142a02",
-   "t": "Need to migrate Saas Application to railway",
    "score": 2,
    "notes": [
     "竞争低"
@@ -237,8 +239,17 @@
    ]
   },
   {
+   "h": "/questions/n8n-issue-google-drive-trigger-stuck-i-468a277f",
+   "t": "[n8n Issue] Google Drive Trigger stuck in infinite loop (Fetch Test Event) after updating to v2.1.4 $10 1 reply 1y by afluisaude",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
    "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
-   "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
+   "t": "Docker build failing to clone private Swift package dependency",
    "score": -2,
    "notes": [
     "竞争低",
