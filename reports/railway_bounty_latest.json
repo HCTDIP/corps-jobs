@@ -1,6 +1,6 @@
 {
- "at": "2026-12-26T10:37:47.338696+00:00",
- "total": 27,
+ "at": "2026-12-26T17:50:58.546639+00:00",
+ "total": 28,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -14,51 +14,20 @@
  ],
  "new": [
   {
-   "h": "/questions/i-m-losing-my-mind-trying-to-get-private-d7e9fab8",
-   "t": "I'm losing my mind trying to get private networking to work.",
+   "h": "/questions/every-build-fails-at-build-image-with-dbabf205",
+   "t": "Every build fails at \"Build image\" with no build logs since 2026-12-20 00:44 UTC",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/can-an-iac-apply-redeploy-a-railway-serv-10559345",
-   "t": "Can an IaC apply redeploy a Railway service last deployed with railway up?",
-   "score": 2,
+   "h": "/questions/n8n-issue-google-drive-trigger-stuck-i-468a277f",
+   "t": "[n8n Issue] Google Drive Trigger stuck in infinite loop (Fetch Test Event) after updating to v2.1.4 $10 1 reply 1y by afluisaude",
+   "score": -2,
    "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/uploads-above-125mb-blocked-with-bare-4-477ca476",
-   "t": "Uploads above ~125MB blocked with bare 403 \"Forbidden\" — Cloudflare-style body size limit on edge, undocumented",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/hi-reiner-how-are-you-ad03a71e",
-   "t": "Hi Reiner, how are you?",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/deployment-unresponsive-75a4eafe",
-   "t": "Deployment unresponsive",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/reclaim-postgres-memory-without-restarti-f1b45e1e",
-   "t": "Reclaim Postgres memory without restarting",
-   "score": 2,
-   "notes": [
-    "竞争低"
+    "竞争低",
+    "⚠平台基建/已解"
    ]
   }
  ],
@@ -137,6 +106,22 @@
    ]
   },
   {
+   "h": "/questions/hi-reiner-how-are-you-ad03a71e",
+   "t": "Hi Reiner, how are you?",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/every-build-fails-at-build-image-with-dbabf205",
+   "t": "Every build fails at \"Build image\" with no build logs since 2026-12-20 00:44 UTC",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/i-m-losing-my-mind-trying-to-get-private-d7e9fab8",
    "t": "I'm losing my mind trying to get private networking to work.",
    "score": 2,
@@ -177,14 +162,6 @@
    ]
   },
   {
-   "h": "/questions/hi-reiner-how-are-you-ad03a71e",
-   "t": "Hi Reiner, how are you?",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/deployment-unresponsive-75a4eafe",
    "t": "Deployment unresponsive",
    "score": 2,
@@ -195,14 +172,6 @@
   {
    "h": "/questions/reclaim-postgres-memory-without-restarti-f1b45e1e",
    "t": "Reclaim Postgres memory without restarting",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/nonproduction-postgresql-keeps-crashing-86800af8",
-   "t": "NonProduction PostgreSQL keeps crashing — request for read-only volume inspection",
    "score": 2,
    "notes": [
     "竞争低"
@@ -258,8 +227,17 @@
    ]
   },
   {
+   "h": "/questions/n8n-issue-google-drive-trigger-stuck-i-468a277f",
+   "t": "[n8n Issue] Google Drive Trigger stuck in infinite loop (Fetch Test Event) after updating to v2.1.4 $10 1 reply 1y by afluisaude",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
    "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
-   "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
+   "t": "Docker build failing to clone private Swift package dependency",
    "score": -2,
    "notes": [
     "竞争低",
