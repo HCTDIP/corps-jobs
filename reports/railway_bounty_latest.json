@@ -1,37 +1,10 @@
 {
- "at": "2026-12-26T01:46:29.017216+00:00",
+ "at": "2026-12-26T10:37:47.338696+00:00",
  "total": 27,
  "hot": [
   {
-   "h": "/questions/oauth-callback-returned-502-with-upstrea-fa80963d",
-   "t": "OAuth callback returned 502 with upstream closed/refused; platform lifecycle evidence needed $20 0 replies 1h by s4zr9fvw2y-hue",
-   "score": 5,
-   "notes": [
-    "数小时内",
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/ssl-certificate-ebcb4eb7",
    "t": "SSL Certificate $10 2 replies 1y by r614",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
-   "t": "Supported maintenance workflow for an existing Strapi service",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/my-node-js-app-crashes-with-set-session-a6f99516",
-   "t": "My Node.js app crashes with Set SESSION_SECRET in your environment before starting the app.",
    "score": 4,
    "notes": [
     "竞争低",
@@ -41,46 +14,58 @@
  ],
  "new": [
   {
-   "h": "/questions/oauth-callback-returned-502-with-upstrea-fa80963d",
-   "t": "OAuth callback returned 502 with upstream closed/refused; platform lifecycle evidence needed $20 0 replies 1h by s4zr9fvw2y-hue",
-   "score": 5,
+   "h": "/questions/i-m-losing-my-mind-trying-to-get-private-d7e9fab8",
+   "t": "I'm losing my mind trying to get private networking to work.",
+   "score": 2,
    "notes": [
-    "数小时内",
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/can-an-iac-apply-redeploy-a-railway-serv-10559345",
+   "t": "Can an IaC apply redeploy a Railway service last deployed with railway up?",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/uploads-above-125mb-blocked-with-bare-4-477ca476",
+   "t": "Uploads above ~125MB blocked with bare 403 \"Forbidden\" — Cloudflare-style body size limit on edge, undocumented",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/hi-reiner-how-are-you-ad03a71e",
+   "t": "Hi Reiner, how are you?",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/deployment-unresponsive-75a4eafe",
+   "t": "Deployment unresponsive",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/reclaim-postgres-memory-without-restarti-f1b45e1e",
+   "t": "Reclaim Postgres memory without restarting",
+   "score": 2,
+   "notes": [
     "竞争低"
    ]
   }
  ],
  "all": [
   {
-   "h": "/questions/oauth-callback-returned-502-with-upstrea-fa80963d",
-   "t": "OAuth callback returned 502 with upstream closed/refused; platform lifecycle evidence needed $20 0 replies 1h by s4zr9fvw2y-hue",
-   "score": 5,
-   "notes": [
-    "数小时内",
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/ssl-certificate-ebcb4eb7",
    "t": "SSL Certificate $10 2 replies 1y by r614",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/supported-maintenance-workflow-for-an-ex-c9b92ebf",
-   "t": "Supported maintenance workflow for an existing Strapi service",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/my-node-js-app-crashes-with-set-session-a6f99516",
-   "t": "My Node.js app crashes with Set SESSION_SECRET in your environment before starting the app.",
    "score": 4,
    "notes": [
     "竞争低",
@@ -152,8 +137,16 @@
    ]
   },
   {
-   "h": "/questions/nonproduction-postgresql-keeps-crashing-86800af8",
-   "t": "NonProduction PostgreSQL keeps crashing — request for read-only volume inspection",
+   "h": "/questions/i-m-losing-my-mind-trying-to-get-private-d7e9fab8",
+   "t": "I'm losing my mind trying to get private networking to work.",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/can-an-iac-apply-redeploy-a-railway-serv-10559345",
+   "t": "Can an IaC apply redeploy a Railway service last deployed with railway up?",
    "score": 2,
    "notes": [
     "竞争低"
@@ -168,32 +161,48 @@
    ]
   },
   {
-   "h": "/questions/every-build-fails-at-build-image-with-dbabf205",
-   "t": "Every build fails at \"Build image\" with no build logs since 2026-12-20 00:44 UTC",
+   "h": "/questions/uploads-above-125mb-blocked-with-bare-4-477ca476",
+   "t": "Uploads above ~125MB blocked with bare 403 \"Forbidden\" — Cloudflare-style body size limit on edge, undocumented",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/googlebot-requests-fail-before-they-reac-2adb6e4b",
-   "t": "Googlebot requests fail before they reach the HTTP logs (EU West service, custom domain)",
+   "h": "/questions/oauth-callback-returned-502-with-upstrea-fa80963d",
+   "t": "OAuth callback returned 502 with upstream closed/refused; platform lifecycle evidence needed",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/sandboxed-chromium-stopped-launching-on-9a9cce88",
-   "t": "Sandboxed Chromium stopped launching on an existing Railway service (namespace EPERM)",
+   "h": "/questions/hi-reiner-how-are-you-ad03a71e",
+   "t": "Hi Reiner, how are you?",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/network-access-issue-on-glo-network-nige-69efdc12",
-   "t": "Network Access Issue on GLO Network Nigeria",
+   "h": "/questions/deployment-unresponsive-75a4eafe",
+   "t": "Deployment unresponsive",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/reclaim-postgres-memory-without-restarti-f1b45e1e",
+   "t": "Reclaim Postgres memory without restarting",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/nonproduction-postgresql-keeps-crashing-86800af8",
+   "t": "NonProduction PostgreSQL keeps crashing — request for read-only volume inspection",
    "score": 2,
    "notes": [
     "竞争低"
@@ -250,7 +259,7 @@
   },
   {
    "h": "/questions/docker-build-failing-to-clone-private-sw-50368950",
-   "t": "Docker build failing to clone private Swift package dependency",
+   "t": "Docker build failing to clone private Swift package dependency $10 1 reply 1y by yosi199",
    "score": -2,
    "notes": [
     "竞争低",
