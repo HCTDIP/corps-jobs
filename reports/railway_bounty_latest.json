@@ -1,6 +1,6 @@
 {
- "at": "2026-12-26T22:26:26.429119+00:00",
- "total": 28,
+ "at": "2026-12-27T06:35:55.942742+00:00",
+ "total": 27,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -10,13 +10,58 @@
     "竞争低",
     "提问·配置型"
    ]
+  },
+  {
+   "h": "/questions/spa-routing-fallback-not-working-all-c-2a00db3e",
+   "t": "SPA routing fallback not working - all client-side routes return 404\"",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
   }
  ],
- "new": [],
+ "new": [
+  {
+   "h": "/questions/spa-routing-fallback-not-working-all-c-2a00db3e",
+   "t": "SPA routing fallback not working - all client-side routes return 404\"",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/two-specific-files-in-my-persistent-volu-959a93ad",
+   "t": "Two specific files in my persistent volume vanish on every redeploy",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/healthcheck-fails-although-the-app-is-up-909137e8",
+   "t": "Healthcheck fails although the app is up: no probe request reaches the container (2 deployments, staging)",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  }
+ ],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
    "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/spa-routing-fallback-not-working-all-c-2a00db3e",
+   "t": "SPA routing fallback not working - all client-side routes return 404\"",
    "score": 4,
    "notes": [
     "竞争低",
@@ -88,6 +133,14 @@
    ]
   },
   {
+   "h": "/questions/two-specific-files-in-my-persistent-volu-959a93ad",
+   "t": "Two specific files in my persistent volume vanish on every redeploy",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/hi-reiner-how-are-you-ad03a71e",
    "t": "Hi Reiner, how are you?",
    "score": 2,
@@ -122,38 +175,6 @@
   {
    "h": "/questions/production-domain-returns-404-applicat-0d2c3b09",
    "t": "Production domain returns 404 – Application not found",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/uploads-above-125mb-blocked-with-bare-4-477ca476",
-   "t": "Uploads above ~125MB blocked with bare 403 \"Forbidden\" — Cloudflare-style body size limit on edge, undocumented",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/oauth-callback-returned-502-with-upstrea-fa80963d",
-   "t": "OAuth callback returned 502 with upstream closed/refused; platform lifecycle evidence needed",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/deployment-unresponsive-75a4eafe",
-   "t": "Deployment unresponsive",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/reclaim-postgres-memory-without-restarti-f1b45e1e",
-   "t": "Reclaim Postgres memory without restarting",
    "score": 2,
    "notes": [
     "竞争低"
@@ -211,6 +232,15 @@
   {
    "h": "/questions/n8n-issue-google-drive-trigger-stuck-i-468a277f",
    "t": "[n8n Issue] Google Drive Trigger stuck in infinite loop (Fetch Test Event) after updating to v2.1.4 $10 1 reply 1y by afluisaude",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/healthcheck-fails-although-the-app-is-up-909137e8",
+   "t": "Healthcheck fails although the app is up: no probe request reaches the container (2 deployments, staging)",
    "score": -2,
    "notes": [
     "竞争低",
