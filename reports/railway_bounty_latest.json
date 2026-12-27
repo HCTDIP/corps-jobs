@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T06:35:55.942742+00:00",
+ "at": "2026-12-27T14:00:05.396607+00:00",
  "total": 27,
  "hot": [
   {
@@ -23,25 +23,17 @@
  ],
  "new": [
   {
-   "h": "/questions/spa-routing-fallback-not-working-all-c-2a00db3e",
-   "t": "SPA routing fallback not working - all client-side routes return 404\"",
-   "score": 4,
+   "h": "/questions/webhook-handler-times-out-accessing-mong-41be7547",
+   "t": "webhook handler times out accessing MongoDB $10 1 reply 1y by kgilfilen",
+   "score": -2,
    "notes": [
     "竞争低",
-    "提问·配置型"
+    "⚠平台基建/已解"
    ]
   },
   {
-   "h": "/questions/two-specific-files-in-my-persistent-volu-959a93ad",
-   "t": "Two specific files in my persistent volume vanish on every redeploy",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/healthcheck-fails-although-the-app-is-up-909137e8",
-   "t": "Healthcheck fails although the app is up: no probe request reaches the container (2 deployments, staging)",
+   "h": "/questions/i-had-n8n-deployed-and-working-but-now-i-aa455d93",
+   "t": "I had n8n deployed and working but now its giving: \"{\"code\":503,\"message\":\"Database is not ready!\"}\" $10 1 reply 1y by frederico-rocha",
    "score": -2,
    "notes": [
     "竞争低",
@@ -133,6 +125,14 @@
    ]
   },
   {
+   "h": "/questions/i-created-a-bucket-and-connected-to-djan-7d1d58a6",
+   "t": "I created a bucket and connected to django storage to save images f",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/two-specific-files-in-my-persistent-volu-959a93ad",
    "t": "Two specific files in my persistent volume vanish on every redeploy",
    "score": 2,
@@ -165,22 +165,6 @@
    ]
   },
   {
-   "h": "/questions/can-an-iac-apply-redeploy-a-railway-serv-10559345",
-   "t": "Can an IaC apply redeploy a Railway service last deployed with railway up?",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/production-domain-returns-404-applicat-0d2c3b09",
-   "t": "Production domain returns 404 – Application not found",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/this-deployment-is-temporarily-paused-b-ca412865",
    "t": "This deployment is temporarily paused bom1::9bkln-1770210017515-a5451162c08f $10 3 replies 1y by nirala96",
    "score": -1,
@@ -205,14 +189,6 @@
    ]
   },
   {
-   "h": "/questions/i-created-a-bucket-and-connected-to-djan-7d1d58a6",
-   "t": "I created a bucket and connected to django storage to save images f $10 3 replies 1y by irvispano1",
-   "score": -1,
-   "notes": [
-    "已3回复"
-   ]
-  },
-  {
    "h": "/questions/i-m-facing-an-issue-with-my-fastify-back-a4f2959a",
    "t": "I’m facing an issue with my Fastify backend deployment. $10 4 replies 1y by nitinramrathod",
    "score": -1,
@@ -230,8 +206,26 @@
    ]
   },
   {
+   "h": "/questions/webhook-handler-times-out-accessing-mong-41be7547",
+   "t": "webhook handler times out accessing MongoDB $10 1 reply 1y by kgilfilen",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/i-had-n8n-deployed-and-working-but-now-i-aa455d93",
+   "t": "I had n8n deployed and working but now its giving: \"{\"code\":503,\"message\":\"Database is not ready!\"}\" $10 1 reply 1y by frederico-rocha",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
    "h": "/questions/n8n-issue-google-drive-trigger-stuck-i-468a277f",
-   "t": "[n8n Issue] Google Drive Trigger stuck in infinite loop (Fetch Test Event) after updating to v2.1.4 $10 1 reply 1y by afluisaude",
+   "t": "[n8n Issue] Google Drive Trigger stuck in infinite loop (Fetch Test Event) after updating to v2.1.4",
    "score": -2,
    "notes": [
     "竞争低",
