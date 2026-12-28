@@ -1,10 +1,10 @@
-=== 外部赏金扫描 2026-12-28T04:00Z（第 278 轮）===
+=== 外部赏金扫描 2026-12-28T15:13Z（第 279 轮）===
 Superteam 开放任务: 6 | 本轮新增: 0
 
 💰 当前所有「疑似无地区限制 + 赏金 >=$100」（提交越少越值得抢）:
-  $5000   [125 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000 
-  $1000   [791 提交] 2027-01-04 | TokenPocket Holiday Creator Challenge 🎁
-  $1000   [1591 提交] 2026-12-28 | Create & Earn with Transit: Share Your Trading Exper
+  $5000   [126 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000 
+  $1000   [852 提交] 2027-01-04 | TokenPocket Holiday Creator Challenge 🎁
+  $1000   [1662 提交] 2026-12-28 | Create & Earn with Transit: Share Your Trading Exper
 
 ⚠️  提醒：global_ok 只是「sponsor 没有地区分会」，真限制要读任务描述确认
 
