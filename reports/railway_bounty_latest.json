@@ -1,6 +1,6 @@
 {
- "at": "2026-12-28T01:42:40.970288+00:00",
- "total": 28,
+ "at": "2026-12-28T12:28:57.813487+00:00",
+ "total": 27,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -12,40 +12,7 @@
    ]
   }
  ],
- "new": [
-  {
-   "h": "/questions/railway-pro-volume-backup-and-isolated-r-c838fa93",
-   "t": "Railway Pro Volume Backup and Isolated Restore — PGlite Database",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/two-specific-files-in-my-persistent-volu-959a93ad",
-   "t": "Two specific files in my persistent volume vanish on every redeploy",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/private-docker-digest-source-graphql-pr-54fc88f1",
-   "t": "Private Docker digest source: GraphQL promotion and runtime digest type",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/postgres-not-connect-to-database-d1faf4c7",
-   "t": "Postgres not connect to database",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  }
- ],
+ "new": [],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -187,14 +154,6 @@
   {
    "h": "/questions/hi-reiner-how-are-you-ad03a71e",
    "t": "Hi Reiner, how are you?",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/sandboxed-chromium-stopped-launching-on-9a9cce88",
-   "t": "Sandboxed Chromium stopped launching on an existing Railway service (namespace EPERM)",
    "score": 2,
    "notes": [
     "竞争低"
