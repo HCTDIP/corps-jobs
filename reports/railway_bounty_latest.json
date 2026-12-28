@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27T20:01:58.473089+00:00",
- "total": 27,
+ "at": "2026-12-28T01:42:40.970288+00:00",
+ "total": 28,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -14,40 +14,32 @@
  ],
  "new": [
   {
-   "h": "/questions/postgresql-authentication-failure-28p01-2c45e462",
-   "t": "PostgreSQL authentication failure (28P01)",
+   "h": "/questions/railway-pro-volume-backup-and-isolated-r-c838fa93",
+   "t": "Railway Pro Volume Backup and Isolated Restore — PGlite Database",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/how-to-migrate-the-bucket-contents-7dd22b8c",
-   "t": "How to migrate the bucket contents",
+   "h": "/questions/two-specific-files-in-my-persistent-volu-959a93ad",
+   "t": "Two specific files in my persistent volume vanish on every redeploy",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/local-ai-integration-with-railway-relay-9ac9f2b3",
-   "t": "Local AI integration with Railway relay",
+   "h": "/questions/private-docker-digest-source-graphql-pr-54fc88f1",
+   "t": "Private Docker digest source: GraphQL promotion and runtime digest type",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/telegram-bot-suddenly-stopped-responding-5be760bf",
-   "t": "Telegram bot suddenly stopped responding",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/sandboxed-chromium-stopped-launching-on-9a9cce88",
-   "t": "Sandboxed Chromium stopped launching on an existing Railway service (namespace EPERM)",
+   "h": "/questions/postgres-not-connect-to-database-d1faf4c7",
+   "t": "Postgres not connect to database",
    "score": 2,
    "notes": [
     "竞争低"
@@ -129,8 +121,40 @@
    ]
   },
   {
+   "h": "/questions/railway-pro-volume-backup-and-isolated-r-c838fa93",
+   "t": "Railway Pro Volume Backup and Isolated Restore — PGlite Database",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/two-specific-files-in-my-persistent-volu-959a93ad",
+   "t": "Two specific files in my persistent volume vanish on every redeploy",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/postgresql-authentication-failure-28p01-2c45e462",
    "t": "PostgreSQL authentication failure (28P01)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/private-docker-digest-source-graphql-pr-54fc88f1",
+   "t": "Private Docker digest source: GraphQL promotion and runtime digest type",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/postgres-not-connect-to-database-d1faf4c7",
+   "t": "Postgres not connect to database",
    "score": 2,
    "notes": [
     "竞争低"
@@ -171,14 +195,6 @@
   {
    "h": "/questions/sandboxed-chromium-stopped-launching-on-9a9cce88",
    "t": "Sandboxed Chromium stopped launching on an existing Railway service (namespace EPERM)",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/i-created-a-bucket-and-connected-to-djan-7d1d58a6",
-   "t": "I created a bucket and connected to django storage to save images f",
    "score": 2,
    "notes": [
     "竞争低"
@@ -237,24 +253,6 @@
   {
    "h": "/questions/i-had-n8n-deployed-and-working-but-now-i-aa455d93",
    "t": "I had n8n deployed and working but now its giving: \"{\"code\":503,\"message\":\"Database is not ready!\"}\" $10 1 reply 1y by frederico-rocha",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/n8n-issue-google-drive-trigger-stuck-i-468a277f",
-   "t": "[n8n Issue] Google Drive Trigger stuck in infinite loop (Fetch Test Event) after updating to v2.1.4",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
-   ]
-  },
-  {
-   "h": "/questions/healthcheck-fails-although-the-app-is-up-909137e8",
-   "t": "Healthcheck fails although the app is up: no probe request reaches the container (2 deployments, staging)",
    "score": -2,
    "notes": [
     "竞争低",
