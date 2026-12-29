@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T22:59:59.864632+00:00",
+ "at": "2026-12-29T07:41:29.916467+00:00",
  "total": 27,
  "hot": [
   {
@@ -10,13 +10,57 @@
     "竞争低",
     "提问·配置型"
    ]
+  },
+  {
+   "h": "/questions/every-project-token-is-rejected-immediat-bea01555",
+   "t": "Every project token is rejected immediately.",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
   }
  ],
- "new": [],
+ "new": [
+  {
+   "h": "/questions/every-project-token-is-rejected-immediat-bea01555",
+   "t": "Every project token is rejected immediately.",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/soc2-evidence-9acb4612",
+   "t": "Soc2 Evidence",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/expect-100-continue-hangs-at-the-edge-5d94720a",
+   "t": "Expect: 100-continue hangs at the edge (project pacific-vision / tienda)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  }
+ ],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
    "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/every-project-token-is-rejected-immediat-bea01555",
+   "t": "Every project token is rejected immediately.",
    "score": 4,
    "notes": [
     "竞争低",
@@ -88,6 +132,30 @@
    ]
   },
   {
+   "h": "/questions/soc2-evidence-9acb4612",
+   "t": "Soc2 Evidence",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/local-ai-integration-with-railway-relay-9ac9f2b3",
+   "t": "Local AI integration with Railway relay",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/expect-100-continue-hangs-at-the-edge-5d94720a",
+   "t": "Expect: 100-continue hangs at the edge (project pacific-vision / tienda)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/railway-pro-volume-backup-and-isolated-r-c838fa93",
    "t": "Railway Pro Volume Backup and Isolated Restore — PGlite Database",
    "score": 2,
@@ -122,38 +190,6 @@
   {
    "h": "/questions/postgres-not-connect-to-database-d1faf4c7",
    "t": "Postgres not connect to database",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/how-to-migrate-the-bucket-contents-7dd22b8c",
-   "t": "How to migrate the bucket contents",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/local-ai-integration-with-railway-relay-9ac9f2b3",
-   "t": "Local AI integration with Railway relay",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/telegram-bot-suddenly-stopped-responding-5be760bf",
-   "t": "Telegram bot suddenly stopped responding",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/hi-reiner-how-are-you-ad03a71e",
-   "t": "Hi Reiner, how are you?",
    "score": 2,
    "notes": [
     "竞争低"
