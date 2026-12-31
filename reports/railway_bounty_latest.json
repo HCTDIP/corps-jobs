@@ -1,6 +1,6 @@
 {
- "at": "2026-12-31T00:03:30.214779+00:00",
- "total": 27,
+ "at": "2026-12-31T07:24:01.372792+00:00",
+ "total": 26,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -12,8 +12,8 @@
    ]
   },
   {
-   "h": "/questions/documented-project-token-query-returns-h-ec5bd232",
-   "t": "Documented project-token query returns HTTP 403 from GitHub Actions",
+   "h": "/questions/staging-openai-costs-api-reconciliation-25b6fb76",
+   "t": "Staging OpenAI Costs API reconciliation mismatch – budget guard blocking generation",
    "score": 4,
    "notes": [
     "竞争低",
@@ -21,8 +21,8 @@
    ]
   },
   {
-   "h": "/questions/staging-openai-costs-api-reconciliation-25b6fb76",
-   "t": "Staging OpenAI Costs API reconciliation mismatch – budget guard blocking generation",
+   "h": "/questions/documented-project-token-query-returns-h-ec5bd232",
+   "t": "Documented project-token query returns HTTP 403 from GitHub Actions",
    "score": 4,
    "notes": [
     "竞争低",
@@ -39,25 +39,7 @@
    ]
   }
  ],
- "new": [
-  {
-   "h": "/questions/documented-project-token-query-returns-h-ec5bd232",
-   "t": "Documented project-token query returns HTTP 403 from GitHub Actions",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/prime-trade-alerts-pro-v6-production-s-8fbc19a4",
-   "t": "PRIME TRADE ALERTS PRO V6 — Production Scanner Connection Failure",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  }
- ],
+ "new": [],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -69,8 +51,8 @@
    ]
   },
   {
-   "h": "/questions/documented-project-token-query-returns-h-ec5bd232",
-   "t": "Documented project-token query returns HTTP 403 from GitHub Actions",
+   "h": "/questions/staging-openai-costs-api-reconciliation-25b6fb76",
+   "t": "Staging OpenAI Costs API reconciliation mismatch – budget guard blocking generation",
    "score": 4,
    "notes": [
     "竞争低",
@@ -78,8 +60,8 @@
    ]
   },
   {
-   "h": "/questions/staging-openai-costs-api-reconciliation-25b6fb76",
-   "t": "Staging OpenAI Costs API reconciliation mismatch – budget guard blocking generation",
+   "h": "/questions/documented-project-token-query-returns-h-ec5bd232",
+   "t": "Documented project-token query returns HTTP 403 from GitHub Actions",
    "score": 4,
    "notes": [
     "竞争低",
@@ -160,14 +142,6 @@
    ]
   },
   {
-   "h": "/questions/postgresql-tcp-proxy-accepts-connections-512a07b1",
-   "t": "PostgreSQL TCP Proxy Accepts Connections but SSL Negotiation Times Out",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/prime-trade-alerts-pro-v6-production-s-8fbc19a4",
    "t": "PRIME TRADE ALERTS PRO V6 — Production Scanner Connection Failure",
    "score": 2,
@@ -196,6 +170,15 @@
    "t": "Pre-Deployment Technical Inquiry — PostgreSQL Security Requirements and Railway Compatibility",
    "score": 2,
    "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/postgresql-tcp-proxy-accepts-connections-512a07b1",
+   "t": "PostgreSQL TCP Proxy Accepts Connections but SSL Negotiation Times Out $20 0 replies 1m by thanasak1412",
+   "score": -1,
+   "notes": [
+    "陈旧",
     "竞争低"
    ]
   },
@@ -229,14 +212,6 @@
    "score": -1,
    "notes": [
     "已4回复"
-   ]
-  },
-  {
-   "h": "/questions/ollama-multi-model-issue-79f802c8",
-   "t": "Ollama Multi-Model Issue $10 3 replies 1y by ahmedammar619",
-   "score": -1,
-   "notes": [
-    "已3回复"
    ]
   },
   {
