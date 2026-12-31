@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T07:24:01.372792+00:00",
+ "at": "2026-12-31T17:31:30.733907+00:00",
  "total": 26,
  "hot": [
   {
@@ -39,7 +39,16 @@
    ]
   }
  ],
- "new": [],
+ "new": [
+  {
+   "h": "/questions/sandboxed-chromium-stopped-launching-on-9a9cce88",
+   "t": "Sandboxed Chromium stopped launching on an existing Railway service (namespace EPERM)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  }
+ ],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
@@ -134,8 +143,16 @@
    ]
   },
   {
-   "h": "/questions/zero-downtime-transfer-of-a-railway-gene-5acc1044",
-   "t": "Zero-downtime transfer of a Railway-generated hostname",
+   "h": "/questions/sandboxed-chromium-stopped-launching-on-9a9cce88",
+   "t": "Sandboxed Chromium stopped launching on an existing Railway service (namespace EPERM)",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/pre-deployment-technical-inquiry-postg-13c3ef15",
+   "t": "Pre-Deployment Technical Inquiry — PostgreSQL Security Requirements and Railway Compatibility",
    "score": 2,
    "notes": [
     "竞争低"
@@ -150,24 +167,16 @@
    ]
   },
   {
+   "h": "/questions/zero-downtime-transfer-of-a-railway-gene-5acc1044",
+   "t": "Zero-downtime transfer of a Railway-generated hostname",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/all-requests-to-python-service-502-with-3f1570ef",
    "t": "All requests to python service 502 with no logs available",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/deploying-37signals-writebook-as-a-comp-762bb8bb",
-   "t": "deploying 37signals' Writebook as a complete beginner",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/pre-deployment-technical-inquiry-postg-13c3ef15",
-   "t": "Pre-Deployment Technical Inquiry — PostgreSQL Security Requirements and Railway Compatibility",
    "score": 2,
    "notes": [
     "竞争低"
