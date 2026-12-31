@@ -1,10 +1,28 @@
 {
- "at": "2026-12-30T07:18:43.504087+00:00",
+ "at": "2026-12-31T00:03:30.214779+00:00",
  "total": 27,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
    "t": "SSL Certificate $10 2 replies 1y by r614",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/documented-project-token-query-returns-h-ec5bd232",
+   "t": "Documented project-token query returns HTTP 403 from GitHub Actions",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/staging-openai-costs-api-reconciliation-25b6fb76",
+   "t": "Staging OpenAI Costs API reconciliation mismatch – budget guard blocking generation",
    "score": 4,
    "notes": [
     "竞争低",
@@ -19,21 +37,12 @@
     "竞争低",
     "提问·配置型"
    ]
-  },
-  {
-   "h": "/questions/staging-openai-costs-api-reconciliation-25b6fb76",
-   "t": "Staging OpenAI Costs API reconciliation mismatch – budget guard blocking generation",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
   }
  ],
  "new": [
   {
-   "h": "/questions/staging-openai-costs-api-reconciliation-25b6fb76",
-   "t": "Staging OpenAI Costs API reconciliation mismatch – budget guard blocking generation",
+   "h": "/questions/documented-project-token-query-returns-h-ec5bd232",
+   "t": "Documented project-token query returns HTTP 403 from GitHub Actions",
    "score": 4,
    "notes": [
     "竞争低",
@@ -41,36 +50,11 @@
    ]
   },
   {
-   "h": "/questions/zero-downtime-transfer-of-a-railway-gene-5acc1044",
-   "t": "Zero-downtime transfer of a Railway-generated hostname",
+   "h": "/questions/prime-trade-alerts-pro-v6-production-s-8fbc19a4",
+   "t": "PRIME TRADE ALERTS PRO V6 — Production Scanner Connection Failure",
    "score": 2,
    "notes": [
     "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/domain-redirect-626d99f0",
-   "t": "domain redirect $10 4 replies 1y by zizo",
-   "score": -1,
-   "notes": [
-    "已4回复"
-   ]
-  },
-  {
-   "h": "/questions/ollama-multi-model-issue-79f802c8",
-   "t": "Ollama Multi-Model Issue $10 3 replies 1y by ahmedammar619",
-   "score": -1,
-   "notes": [
-    "已3回复"
-   ]
-  },
-  {
-   "h": "/questions/i-had-n8n-deployed-and-working-but-now-i-aa455d93",
-   "t": "I had n8n deployed and working but now its giving: \"{\"code\":503,\"message\":\"Database is not ready!\"}\" $10 1 reply 1y by frederico-rocha",
-   "score": -2,
-   "notes": [
-    "竞争低",
-    "⚠平台基建/已解"
    ]
   }
  ],
@@ -85,8 +69,8 @@
    ]
   },
   {
-   "h": "/questions/403-forbidden-error-with-shiprocket-api-4b1e4096",
-   "t": "403 Forbidden Error with Shiprocket API on Railway (Works Fine Locally)",
+   "h": "/questions/documented-project-token-query-returns-h-ec5bd232",
+   "t": "Documented project-token query returns HTTP 403 from GitHub Actions",
    "score": 4,
    "notes": [
     "竞争低",
@@ -96,6 +80,15 @@
   {
    "h": "/questions/staging-openai-costs-api-reconciliation-25b6fb76",
    "t": "Staging OpenAI Costs API reconciliation mismatch – budget guard blocking generation",
+   "score": 4,
+   "notes": [
+    "竞争低",
+    "提问·配置型"
+   ]
+  },
+  {
+   "h": "/questions/403-forbidden-error-with-shiprocket-api-4b1e4096",
+   "t": "403 Forbidden Error with Shiprocket API on Railway (Works Fine Locally)",
    "score": 4,
    "notes": [
     "竞争低",
@@ -159,22 +152,6 @@
    ]
   },
   {
-   "h": "/questions/all-requests-to-python-service-502-with-3f1570ef",
-   "t": "All requests to python service 502 with no logs available",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/deploying-37signals-writebook-as-a-comp-762bb8bb",
-   "t": "deploying 37signals' Writebook as a complete beginner",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
    "h": "/questions/zero-downtime-transfer-of-a-railway-gene-5acc1044",
    "t": "Zero-downtime transfer of a Railway-generated hostname",
    "score": 2,
@@ -191,24 +168,32 @@
    ]
   },
   {
+   "h": "/questions/prime-trade-alerts-pro-v6-production-s-8fbc19a4",
+   "t": "PRIME TRADE ALERTS PRO V6 — Production Scanner Connection Failure",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/all-requests-to-python-service-502-with-3f1570ef",
+   "t": "All requests to python service 502 with no logs available",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/deploying-37signals-writebook-as-a-comp-762bb8bb",
+   "t": "deploying 37signals' Writebook as a complete beginner",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
    "h": "/questions/pre-deployment-technical-inquiry-postg-13c3ef15",
    "t": "Pre-Deployment Technical Inquiry — PostgreSQL Security Requirements and Railway Compatibility",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/railway-pro-volume-backup-and-isolated-r-c838fa93",
-   "t": "Railway Pro Volume Backup and Isolated Restore — PGlite Database",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/socket-io-web-socket-upgrade-fails-on-rai-1a9b6c9e",
-   "t": "Socket.io WebSocket upgrade fails on Railway despite custom domain - polling works fine",
    "score": 2,
    "notes": [
     "竞争低"
