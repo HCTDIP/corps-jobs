@@ -1,16 +1,13 @@
 {
-  "at": "2026-12-31T22:58Z",
-  "runs": 288,
+  "at": "2027-01-01T04:46Z",
+  "runs": 289,
   "open_total": 5,
-  "new_count": 1,
-  "new_items": [
-    "$500    [  0 提交] [无地区限制] RaptorX Research Challenge 2027: Ask Better Questions. F"
-  ],
+  "new_count": 0,
+  "new_items": [],
   "global_candidates": [
-    "$500    [  0 提交] [无地区限制] RaptorX Research Challenge 2027: Ask Better Questions. F",
-    "$500    [  0 提交] 2027-01-26 | RaptorX Research Challenge 2027: Ask Better Question",
-    "$5000   [137 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000",
-    "$1000   [1083 提交] 2027-01-04 | TokenPocket Holiday Creator Challenge 🎁"
+    "$500    [ 26 提交] 2027-01-26 | RaptorX Research Challenge 2027: Ask Better Question",
+    "$5000   [138 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000",
+    "$1000   [1110 提交] 2027-01-04 | TokenPocket Holiday Creator Challenge 🎁"
   ],
   "repo": "https://github.com/HCTDIP/corps-jobs"
 }
