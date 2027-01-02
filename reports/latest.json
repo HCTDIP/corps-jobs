@@ -1,13 +1,13 @@
 {
-  "at": "2027-01-02T04:13Z",
-  "runs": 292,
+  "at": "2027-01-02T12:50Z",
+  "runs": 293,
   "open_total": 5,
   "new_count": 0,
   "new_items": [],
   "global_candidates": [
-    "$500    [ 91 提交] 2027-01-26 | RaptorX Research Challenge 2027: Ask Better Question",
+    "$500    [108 提交] 2027-01-26 | RaptorX Research Challenge 2027: Ask Better Question",
     "$5000   [139 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000",
-    "$1000   [1205 提交] 2027-01-04 | TokenPocket Holiday Creator Challenge 🎁"
+    "$1000   [1253 提交] 2027-01-04 | TokenPocket Holiday Creator Challenge 🎁"
   ],
   "repo": "https://github.com/HCTDIP/corps-jobs"
 }
