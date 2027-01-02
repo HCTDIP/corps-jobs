@@ -1,19 +1,10 @@
 {
- "at": "2027-01-01T17:44:22.651143+00:00",
+ "at": "2027-01-02T00:13:10.392737+00:00",
  "total": 27,
  "hot": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
-   "t": "SSL Certificate $10 2 replies 1y by r614",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/documented-project-token-query-returns-h-ec5bd232",
-   "t": "Documented project-token query returns HTTP 403 from GitHub Actions",
+   "t": "SSL Certificate",
    "score": 4,
    "notes": [
     "竞争低",
@@ -23,35 +14,36 @@
  ],
  "new": [
   {
-   "h": "/questions/deployment-on-trial-plan-is-down-when-wi-bdfceb33",
-   "t": "deployment on trial plan is down when will it come back?",
+   "h": "/questions/nextjs-railpack-deploy-randomly-not-work-ea0f708b",
+   "t": "Nextjs Railpack deploy randomly not working $10 1 reply 1y by lukasthrane",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/icelake-machine-problem-4f82ff7e",
-   "t": "Icelake Machine Problem",
-   "score": 2,
+   "h": "/questions/eternal-healthcheck-failure-bb7a9e07",
+   "t": "Eternal Healthcheck Failure",
+   "score": -2,
    "notes": [
-    "竞争低"
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/critical-bun-backend-on-railway-memor-9471c2fc",
+   "t": "Critical: Bun backend on Railway — memory growth, frequent request hangs/timeouts, slow/stuck deploys",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
    ]
   }
  ],
  "all": [
   {
    "h": "/questions/ssl-certificate-ebcb4eb7",
-   "t": "SSL Certificate $10 2 replies 1y by r614",
-   "score": 4,
-   "notes": [
-    "竞争低",
-    "提问·配置型"
-   ]
-  },
-  {
-   "h": "/questions/documented-project-token-query-returns-h-ec5bd232",
-   "t": "Documented project-token query returns HTTP 403 from GitHub Actions",
+   "t": "SSL Certificate",
    "score": 4,
    "notes": [
     "竞争低",
@@ -115,8 +107,8 @@
    ]
   },
   {
-   "h": "/questions/deployment-on-trial-plan-is-down-when-wi-bdfceb33",
-   "t": "deployment on trial plan is down when will it come back?",
+   "h": "/questions/nextjs-railpack-deploy-randomly-not-work-ea0f708b",
+   "t": "Nextjs Railpack deploy randomly not working $10 1 reply 1y by lukasthrane",
    "score": 2,
    "notes": [
     "竞争低"
@@ -131,16 +123,24 @@
    ]
   },
   {
-   "h": "/questions/sandboxed-chromium-stopped-launching-on-9a9cce88",
-   "t": "Sandboxed Chromium stopped launching on an existing Railway service (namespace EPERM)",
+   "h": "/questions/restoring-access-to-the-database-deb2ba91",
+   "t": "Restoring access to the database",
    "score": 2,
    "notes": [
     "竞争低"
    ]
   },
   {
-   "h": "/questions/restoring-access-to-the-database-deb2ba91",
-   "t": "Restoring access to the database",
+   "h": "/questions/deployment-on-trial-plan-is-down-when-wi-bdfceb33",
+   "t": "deployment on trial plan is down when will it come back?",
+   "score": 2,
+   "notes": [
+    "竞争低"
+   ]
+  },
+  {
+   "h": "/questions/sandboxed-chromium-stopped-launching-on-9a9cce88",
+   "t": "Sandboxed Chromium stopped launching on an existing Railway service (namespace EPERM)",
    "score": 2,
    "notes": [
     "竞争低"
@@ -157,22 +157,6 @@
   {
    "h": "/questions/postgresql-tcp-proxy-accepts-connections-512a07b1",
    "t": "PostgreSQL TCP Proxy Accepts Connections but SSL Negotiation Times Out",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/oauth-callback-returned-502-with-upstrea-fa80963d",
-   "t": "OAuth callback returned 502 with upstream closed/refused; platform lifecycle evidence needed",
-   "score": 2,
-   "notes": [
-    "竞争低"
-   ]
-  },
-  {
-   "h": "/questions/zero-downtime-transfer-of-a-railway-gene-5acc1044",
-   "t": "Zero-downtime transfer of a Railway-generated hostname",
    "score": 2,
    "notes": [
     "竞争低"
@@ -239,6 +223,24 @@
   {
    "h": "/questions/i-had-n8n-deployed-and-working-but-now-i-aa455d93",
    "t": "I had n8n deployed and working but now its giving: \"{\"code\":503,\"message\":\"Database is not ready!\"}\" $10 1 reply 1y by frederico-rocha",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/eternal-healthcheck-failure-bb7a9e07",
+   "t": "Eternal Healthcheck Failure",
+   "score": -2,
+   "notes": [
+    "竞争低",
+    "⚠平台基建/已解"
+   ]
+  },
+  {
+   "h": "/questions/critical-bun-backend-on-railway-memor-9471c2fc",
+   "t": "Critical: Bun backend on Railway — memory growth, frequent request hangs/timeouts, slow/stuck deploys",
    "score": -2,
    "notes": [
     "竞争低",
