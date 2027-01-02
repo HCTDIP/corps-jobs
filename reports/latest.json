@@ -1,17 +1,13 @@
 {
-  "at": "2027-01-01T23:02Z",
-  "runs": 291,
-  "open_total": 6,
-  "new_count": 1,
-  "new_items": [
-    "$500    [  0 提交] [无地区限制] 1 Selfie, 4 Looks: Create an AI Try-On Video for Peckle"
-  ],
+  "at": "2027-01-02T04:13Z",
+  "runs": 292,
+  "open_total": 5,
+  "new_count": 0,
+  "new_items": [],
   "global_candidates": [
-    "$500    [  0 提交] [无地区限制] 1 Selfie, 4 Looks: Create an AI Try-On Video for Peckle",
-    "$500    [  0 提交] 2027-02-02 | 1 Selfie, 4 Looks: Create an AI Try-On Video for Pec",
-    "$500    [ 77 提交] 2027-01-26 | RaptorX Research Challenge 2027: Ask Better Question",
+    "$500    [ 91 提交] 2027-01-26 | RaptorX Research Challenge 2027: Ask Better Question",
     "$5000   [139 提交] 2027-01-11 | MultiHopper Build & Route Challenge | Up to $50,000",
-    "$1000   [1185 提交] 2027-01-04 | TokenPocket Holiday Creator Challenge 🎁"
+    "$1000   [1205 提交] 2027-01-04 | TokenPocket Holiday Creator Challenge 🎁"
   ],
   "repo": "https://github.com/HCTDIP/corps-jobs"
 }
